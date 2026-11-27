@@ -1,0 +1,105 @@
+{
+  "research_scope": "Independent TV-robust LP and public-vote study; separate authored application game",
+  "primary_target": "missed",
+  "tests": {
+    "core_unit_tests": 19,
+    "independent_development_candidates": 44,
+    "independent_test_curves": 44,
+    "independent_test_policies": 6,
+    "authored_games_vs_independent_lp": 60
+  },
+  "browser": {
+    "development_event_states": 188,
+    "development_training_pairs": 676,
+    "development_authored_game_states": 60,
+    "development_event_failures": 0,
+    "direct_cua": true,
+    "iframe_widths": [
+      1440,
+      768,
+      390
+    ],
+    "text_scales": [
+      1,
+      2
+    ],
+    "document_overflow": false,
+    "native_iab_phone_390_by_root": true,
+    "native_spoken_voiceover": false,
+    "all_rich_text_commands": false,
+    "snapshot_download_verified_on_disk": true,
+    "download_event_api_timed_out": true,
+    "missing_data_retry_recovered": true
+  },
+  "axe": {
+    "version": "4.10.3",
+    "violations": 0,
+    "passes": 47,
+    "manual_contrast_nodes": 40,
+    "passes_all_disclosures_open": 48
+  },
+  "contrast_pairs": [
+    {
+      "role": "body",
+      "foreground": "#eef1ed",
+      "background": "#1d2b3b",
+      "ratio": 12.622251902366932
+    },
+    {
+      "role": "secondary text",
+      "foreground": "#bac8d0",
+      "background": "#1d2b3b",
+      "ratio": 8.392056938710331
+    },
+    {
+      "role": "secondary on panel",
+      "foreground": "#bac8d0",
+      "background": "#253649",
+      "ratio": 7.20121856399414
+    },
+    {
+      "role": "accent on background",
+      "foreground": "#dac094",
+      "background": "#1d2b3b",
+      "ratio": 8.178646691128234
+    },
+    {
+      "role": "negative on background",
+      "foreground": "#efb6ad",
+      "background": "#1d2b3b",
+      "ratio": 8.189725994873763
+    },
+    {
+      "role": "control border",
+      "foreground": "#7b8e9f",
+      "background": "#253649",
+      "ratio": 3.648690171909689
+    },
+    {
+      "role": "source gutter",
+      "foreground": "#a0a4bc",
+      "background": "#181825",
+      "ratio": 7.131772515502688
+    },
+    {
+      "role": "source tabs",
+      "foreground": "#cdd6f4",
+      "background": "#181825",
+      "ratio": 12.139034496271739
+    }
+  ],
+  "pagespeed": {
+    "status": "not measured yet"
+  },
+  "source_editor": {
+    "owned_style_id": "ui-page-styles",
+    "utility_svg_pixels": 14,
+    "minimum_button_target_pixels": 44,
+    "keyboard_help": true,
+    "shift_tab_exits_editor": true
+  },
+  "publication": {
+    "status": "awaiting allowlist review"
+  },
+  "date": "2026-11-28"
+}

@@ -18,3 +18,7 @@ data/local/
 .claude/
 results/unit-tests.log
 _site/
+sources/parquet-footer.json
+sources/search-dataset-blobs.json
+sources/search-dataset-metadata.json
+website/fonts/public-sans/*italic*.woff2

@@ -15,3 +15,6 @@ website/dist/
 
 sources/acquisition.lock
 data/local/
+.claude/
+results/unit-tests.log
+_site/

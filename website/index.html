@@ -23,7 +23,7 @@
 <section class="section" id="method"><div class="section-heading"><div><div class="number label">04 / Reproduce &amp; question it</div><h2>Follow the evidence.</h2></div><p>An independent implementation of the paper’s TV-robust optimization, a bounded public-data study, and a new count-aware experiment.</p></div><div class="method-grid"><div><h3>What was reproduced</h3><p>The paper’s linear program was implemented independently with SciPy. Tests compare its value against separate adversary optimizations, known games, permutations and coherent exact clones. The Search Arena study uses the paper’s fixed model pool and four intents, with a new grouped split.</p><p>This does not reproduce every paper experiment, figure or theorem. Upstream notebooks have no declared code license and were read as evidence, not copied or executed.</p><details><summary>Data, split and limitations</summary><p>Search Arena revision fac8dcf… supplies 7,694 recorded votes after fixed intent, language and model filters. Judge-identifier clusters were split 2,541 / 847 / 847 into training / development / test. There are 5,280 decisive votes, including 202 self-comparisons that supply no off-diagonal preference information.</p><p>Released hashed identifiers are grouping keys, not independently verified unique people. Missing comparisons have zero estimated margin but remain visibly unobserved. Ties are excluded from the primary analysis; a saved tie-neutral sensitivity check holds every policy fixed.</p><p>Only non-text columns were acquired in bounded ranges. No prompts, model responses, user locations or conversation text are included. Public artifacts contain aggregate counts and hash-only split witnesses.</p></details></div><div><h3>What I would test next</h3><p>Use a new, separately collected set of preferences to test whether pairwise uncertainty can be calibrated rather than chosen as a count heuristic. Then compare allocation stability and weakest-group preference at equal data and tuning budgets.</p><p>The present result is a reason to refine that question. The positive point estimate alone is not evidence that the extension improves a deployed service.</p><div class="links"><a href="https://proceedings.mlr.press/v306/khalaf26a.html">Primary paper ↗</a><a href="https://huggingface.co/datasets/lmarena-ai/search-arena-24k">Public data ↗</a><a href="https://github.com/Harsh23Kashyap/preference-commons">Code &amp; full findings ↗</a><a href="data.json">Aggregate evidence JSON</a></div></div></div></section><footer class="footer"><p>Built by Harsh Kashyap with Codex assistance. An independent study of work by Khalaf, Wang, Halpern, Shapira, Calmon and Procaccia. No affiliation or endorsement is implied.</p><a href="https://github.com/Harsh23Kashyap/preference-commons/blob/main/PROTOCOL.md">Frozen protocol ↗</a></footer></div></main>
 <noscript><p class="wrap">Interactive controls require JavaScript. The linked repository contains the saved numerical results and full findings.</p></noscript>
 <div
-  id="ui-edit-bar"
+  id="ui-edit-bar" role="region" aria-label="Page editing tools"
   style="
     display: none;
     position: fixed;
@@ -1120,7 +1120,7 @@
     ></div>
     <select
       onchange="applyHeading(this.value);this.selectedIndex=0;"
-      title="Heading level"
+      aria-label="Heading level" title="Heading level"
       style="
         height: 28px;
         border: none;

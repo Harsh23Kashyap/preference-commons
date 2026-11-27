@@ -89,7 +89,37 @@
     }
   ],
   "pagespeed": {
-    "status": "not measured yet"
+    "status": "observed in official UI",
+    "report": "https://pagespeed.web.dev/analysis/https-harsh23kashyap-github-io-preference-commons/srcfngp7huyvo3h5ccjg0e?form_factor=mobile",
+    "captured_at": "2026-11-28 04:56:55 GMT+05:30",
+    "lighthouse_version": "13.6.0",
+    "field_data": "No Data",
+    "mobile": {
+      "performance": 100,
+      "accessibility": 100,
+      "best_practices": 100,
+      "seo": 100,
+      "fcp_seconds": 0.9,
+      "lcp_seconds": 1.1,
+      "tbt_ms": 0,
+      "cls": 0.015,
+      "speed_index_seconds": 1.0
+    },
+    "desktop": {
+      "performance": 100,
+      "accessibility": 100,
+      "best_practices": 100,
+      "seo": 100,
+      "fcp_seconds": 0.3,
+      "lcp_seconds": 0.3,
+      "tbt_ms": 0,
+      "cls": 0,
+      "speed_index_seconds": 0.4
+    },
+    "unscored_cache_estimated_savings_kib": 63,
+    "observed_cache_ttl": "10m",
+    "measured_commit": "d9c7a14c71b632edfab3166ad4d8c68bad025662",
+    "later_evidence_metadata_changes_remeasured": false
   },
   "source_editor": {
     "owned_style_id": "ui-page-styles",
@@ -99,7 +129,14 @@
     "shift_tab_exits_editor": true
   },
   "publication": {
-    "status": "awaiting allowlist review"
+    "status": "deployed",
+    "measured_implementation_commit": "d9c7a14c71b632edfab3166ad4d8c68bad025662",
+    "implementation_ci_run": 46082404115,
+    "implementation_ci_conclusion": "success",
+    "repository": "https://github.com/Harsh23Kashyap/preference-commons",
+    "site": "https://harsh23kashyap.github.io/preference-commons/",
+    "hosted_assets_match_local": true,
+    "followup_scope": "Documentation and evidence metadata only; exact final hash in repository history/private handoff."
   },
   "date": "2026-11-28"
 }

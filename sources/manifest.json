@@ -1,0 +1,28 @@
+{
+  "checked_on": "2026-11-28",
+  "paper": {
+    "url": "https://proceedings.mlr.press/v306/khalaf26a.html",
+    "pdf_url": "https://raw.githubusercontent.com/mlresearch/v306/main/assets/khalaf26a/khalaf26a.pdf",
+    "sha256": "d2ef960fff2618df8e3407fd9163d5ecc3dc7d1166641c39cf2c019d0f102e74",
+    "pages": 32,
+    "extracted_lines_read": 2330
+  },
+  "software": {
+    "url": "https://github.com/hskhalaf/Robust-AI-Evaluation-through-Maximal-Lotteries",
+    "revision": "451dbd5cb54a370585dc64ceff75ec03b068e06b",
+    "selected_notebook": "searcharena/search.ipynb",
+    "selected_notebook_sha256": "2f4a9f753532efacf0aac41964e829db932e941becd93cfea5e9f252a7749cee",
+    "extracted_code_lines_read": 529,
+    "declared_code_license": null,
+    "executed": false,
+    "redistributed": false
+  },
+  "dataset": {
+    "url": "https://huggingface.co/datasets/lmarena-ai/search-arena-24k",
+    "revision": "fac8dcf86146c8773ef020095c5694c9b2bc98d7",
+    "declared_source_blob_sha256": "e2277c5adf9eec39f86fac99927a2902d4ccb5406c6bc01678afc10b22382262",
+    "whole_source_blob_downloaded": false,
+    "logical_prompt_or_output_columns_loaded": false
+  },
+  "public_boundary": "Derived numeric aggregates, hash-only split witnesses and independently authored code only."
+}

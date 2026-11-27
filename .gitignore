@@ -1,0 +1,17 @@
+.venv/
+__pycache__/
+*.pyc
+.DS_Store
+sources/paper*
+sources/*.ipynb
+sources/*-code.py
+sources/*README.md
+sources/*first-rows.json
+sources/raw/
+sources/projected/
+sources/range-cache/
+website/qa/
+website/dist/
+
+sources/acquisition.lock
+data/local/

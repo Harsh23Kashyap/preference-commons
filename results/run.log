@@ -1,0 +1,29 @@
+{
+  "primary": {
+    "rho": 0.9,
+    "gamma": 0.25,
+    "worst_group_difference": 0.007628416724447584,
+    "pooled_difference": 0.0019234762536891603,
+    "success_conditions": {
+      "worst_group_gain_at_least_1pp": false,
+      "pooled_loss_at_most_1pp": true,
+      "development_gate_passed": true
+    },
+    "status": "missed",
+    "paired_cluster_bootstrap_95": {
+      "pooled_win_rate": {
+        "lower_95": -0.005167643167877861,
+        "upper_95": 0.010725484736896277,
+        "defined_draws": 1000,
+        "omitted_draws": 0
+      },
+      "worst_eligible_group_win_rate": {
+        "lower_95": -0.006807382014293532,
+        "upper_95": 0.02086514755804775,
+        "defined_draws": 1000,
+        "omitted_draws": 0
+      }
+    }
+  },
+  "runtime_seconds": 3.738900749995082
+}

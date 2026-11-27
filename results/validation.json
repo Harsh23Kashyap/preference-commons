@@ -1,0 +1,10 @@
+{
+  "status": "passed",
+  "independent_native_metric_recount": true,
+  "development_candidates": 44,
+  "test_curves": 44,
+  "test_policies": 6,
+  "cluster_witnesses": 4235,
+  "private_row_source_available": true,
+  "upstream_model_outputs_downloaded": false
+}

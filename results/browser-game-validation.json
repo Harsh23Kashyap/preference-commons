@@ -1,0 +1,13 @@
+{
+  "status": "passed",
+  "authored_games": 60,
+  "independent_solver": "SciPy HiGHS LP",
+  "checks": [
+    "value",
+    "simplex",
+    "all opponent constraints",
+    "every optimal-face coordinate range"
+  ],
+  "maximum_value_error": 9.25185853854297e-17,
+  "human_results_used": false
+}

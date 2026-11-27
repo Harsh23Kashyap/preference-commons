@@ -1,0 +1,4467 @@
+{
+  "candidates": [
+    {
+      "rho": 0.0,
+      "gamma": 0,
+      "probability": [
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "training_robust_value": 0.0,
+      "solver_seconds": 0.003144832997350022,
+      "primal_residual": 4.1345217011955936e-17,
+      "development": {
+        "group_win_rates": [
+          0.4166666666666667,
+          0.33333333333333337,
+          0.4285714285714286,
+          0.375
+        ],
+        "group_worst_opponent": [
+          12,
+          10,
+          11,
+          10
+        ],
+        "pooled_win_rate": 0.4783033033033033,
+        "pooled_worst_opponent": 12,
+        "worst_eligible_group_win_rate": 0.33333333333333337,
+        "worst_all_group_win_rate": 0.33333333333333337,
+        "eligible_groups": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "group_missing_pair_exposure_at_worst_opponent": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "group_maximum_missing_pair_exposure": [
+          0.0,
+          0.0,
+          1.0,
+          1.0
+        ],
+        "pooled_missing_pair_exposure_at_worst_opponent": 0.0,
+        "pooled_maximum_missing_pair_exposure": 0.33333333333333337,
+        "group_missing_pair_fraction": [
+          0.05128205128205128,
+          0.1282051282051282,
+          0.21794871794871795,
+          0.20512820512820512
+        ],
+        "group_missing_pair_counts": [
+          8,
+          20,
+          34,
+          32
+        ],
+        "support_size": 1,
+        "probability": [
+          0.0,
+          0.0,
+          1.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      }
+    },
+    {
+      "rho": 0.1,
+      "gamma": 0,
+      "probability": [
+        0.0,
+        0.0,
+        0.4909125366065014,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.031627739525867386,
+        0.0,
+        0.09628385010133364,
+        0.0,
+        0.38117587376629775
+      ],
+      "training_robust_value": -0.02433763032574003,
+      "solver_seconds": 0.003424167000048328,
+      "primal_residual": 4.163336342344337e-17,
+      "development": {
+        "group_win_rates": [
+          0.3833874332872254,
+          0.37479236660130877,
+          0.41251644447392793,
+          0.42130975684390104
+        ],
+        "group_worst_opponent": [
+          11,
+          10,
+          2,
+          10
+        ],
+        "pooled_win_rate": 0.49187655635035266,
+        "pooled_worst_opponent": 12,
+        "worst_eligible_group_win_rate": 0.37479236660130877,
+        "worst_all_group_win_rate": 0.37479236660130877,
+        "eligible_groups": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "group_missing_pair_exposure_at_worst_opponent": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "group_maximum_missing_pair_exposure": [
+          0.0,
+          0.12791158962720103,
+          0.5225402761323688,
+          0.5225402761323688
+        ],
+        "pooled_missing_pair_exposure_at_worst_opponent": 0.0,
+        "pooled_maximum_missing_pair_exposure": 0.20889053101913047,
+        "group_missing_pair_fraction": [
+          0.05128205128205128,
+          0.1282051282051282,
+          0.21794871794871795,
+          0.20512820512820512
+        ],
+        "group_missing_pair_counts": [
+          8,
+          20,
+          34,
+          32
+        ],
+        "support_size": 4,
+        "probability": [
+          0.0,
+          0.0,
+          0.4909125366065014,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.031627739525867386,
+          0.0,
+          0.09628385010133364,
+          0.0,
+          0.38117587376629775
+        ]
+      }
+    },
+    {
+      "rho": 0.2,
+      "gamma": 0,
+      "probability": [
+        0.0,
+        0.0,
+        0.38375253315180613,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.29131643978190547,
+        0.0,
+        0.32493102706628835
+      ],
+      "training_robust_value": -0.05609965615474522,
+      "solver_seconds": 0.003160583997669164,
+      "primal_residual": 1.3877787807814457e-17,
+      "development": {
+        "group_win_rates": [
+          0.370214503269777,
+          0.40354814176807013,
+          0.3972920888586344,
+          0.4372613412166475
+        ],
+        "group_worst_opponent": [
+          11,
+          10,
+          2,
+          10
+        ],
+        "pooled_win_rate": 0.4982879756274494,
+        "pooled_worst_opponent": 10,
+        "worst_eligible_group_win_rate": 0.370214503269777,
+        "worst_all_group_win_rate": 0.370214503269777,
+        "eligible_groups": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "group_missing_pair_exposure_at_worst_opponent": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "group_maximum_missing_pair_exposure": [
+          0.0,
+          0.29131643978190547,
+          0.38375253315180613,
+          0.38375253315180613
+        ],
+        "pooled_missing_pair_exposure_at_worst_opponent": 0.0,
+        "pooled_maximum_missing_pair_exposure": 0.2179369154156413,
+        "group_missing_pair_fraction": [
+          0.05128205128205128,
+          0.1282051282051282,
+          0.21794871794871795,
+          0.20512820512820512
+        ],
+        "group_missing_pair_counts": [
+          8,
+          20,
+          34,
+          32
+        ],
+        "support_size": 3,
+        "probability": [
+          0.0,
+          0.0,
+          0.38375253315180613,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.29131643978190547,
+          0.0,
+          0.32493102706628835
+        ]
+      }
+    },
+    {
+      "rho": 0.3,
+      "gamma": 0,
+      "probability": [
+        0.0,
+        0.0,
+        0.6682989580816194,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.33170104191838057,
+        0.0,
+        0.0
+      ],
+      "training_robust_value": -0.08499474249011423,
+      "solver_seconds": 0.0028440829992177896,
+      "primal_residual": 8.326672684688674e-17,
+      "development": {
+        "group_win_rates": [
+          0.4258805844977328,
+          0.3886168403197301,
+          0.4447164930136032,
+          0.41646263023979757
+        ],
+        "group_worst_opponent": [
+          12,
+          10,
+          2,
+          10
+        ],
+        "pooled_win_rate": 0.49361251371981496,
+        "pooled_worst_opponent": 2,
+        "worst_eligible_group_win_rate": 0.3886168403197301,
+        "worst_all_group_win_rate": 0.3886168403197301,
+        "eligible_groups": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "group_missing_pair_exposure_at_worst_opponent": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "group_maximum_missing_pair_exposure": [
+          0.0,
+          0.33170104191838057,
+          0.6682989580816194,
+          0.6682989580816194
+        ],
+        "pooled_missing_pair_exposure_at_worst_opponent": 0.0,
+        "pooled_maximum_missing_pair_exposure": 0.32526492961099435,
+        "group_missing_pair_fraction": [
+          0.05128205128205128,
+          0.1282051282051282,
+          0.21794871794871795,
+          0.20512820512820512
+        ],
+        "group_missing_pair_counts": [
+          8,
+          20,
+          34,
+          32
+        ],
+        "support_size": 2,
+        "probability": [
+          0.0,
+          0.0,
+          0.6682989580816194,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.33170104191838057,
+          0.0,
+          0.0
+        ]
+      }
+    },
+    {
+      "rho": 0.4,
+      "gamma": 0,
+      "probability": [
+        0.0,
+        0.0,
+        0.6834007568180369,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.3165992431819631,
+        0.0,
+        0.0
+      ],
+      "training_robust_value": -0.1048996305653559,
+      "solver_seconds": 0.0028310839988989756,
+      "primal_residual": 5.551115123125783e-17,
+      "development": {
+        "group_win_rates": [
+          0.42546109008838784,
+          0.3860998738636605,
+          0.4472334594696728,
+          0.4145749053977454
+        ],
+        "group_worst_opponent": [
+          12,
+          10,
+          2,
+          10
+        ],
+        "pooled_win_rate": 0.49390332538467163,
+        "pooled_worst_opponent": 2,
+        "worst_eligible_group_win_rate": 0.3860998738636605,
+        "worst_all_group_win_rate": 0.3860998738636605,
+        "eligible_groups": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "group_missing_pair_exposure_at_worst_opponent": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "group_maximum_missing_pair_exposure": [
+          0.0,
+          0.3165992431819631,
+          0.6834007568180369,
+          0.6834007568180369
+        ],
+        "pooled_missing_pair_exposure_at_worst_opponent": 0.0,
+        "pooled_maximum_missing_pair_exposure": 0.32563227066133965,
+        "group_missing_pair_fraction": [
+          0.05128205128205128,
+          0.1282051282051282,
+          0.21794871794871795,
+          0.20512820512820512
+        ],
+        "group_missing_pair_counts": [
+          8,
+          20,
+          34,
+          32
+        ],
+        "support_size": 2,
+        "probability": [
+          0.0,
+          0.0,
+          0.6834007568180369,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.3165992431819631,
+          0.0,
+          0.0
+        ]
+      }
+    },
+    {
+      "rho": 0.5,
+      "gamma": 0,
+      "probability": [
+        0.0,
+        0.0,
+        0.692224184699715,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.30384288451433433,
+        0.0,
+        0.0039329307859505835
+      ],
+      "training_robust_value": -0.1256849352571543,
+      "solver_seconds": 0.002574375001131557,
+      "primal_residual": 4.85722573273506e-17,
+      "development": {
+        "group_win_rates": [
+          0.42543449102422737,
+          0.3842360094714524,
+          0.44870403078328586,
+          0.41329320733135605
+        ],
+        "group_worst_opponent": [
+          12,
+          10,
+          2,
+          10
+        ],
+        "pooled_win_rate": 0.49349216175031146,
+        "pooled_worst_opponent": 12,
+        "worst_eligible_group_win_rate": 0.3842360094714524,
+        "worst_all_group_win_rate": 0.3842360094714524,
+        "eligible_groups": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "group_missing_pair_exposure_at_worst_opponent": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "group_maximum_missing_pair_exposure": [
+          0.0,
+          0.30384288451433433,
+          0.692224184699715,
+          0.692224184699715
+        ],
+        "pooled_missing_pair_exposure_at_worst_opponent": 0.0,
+        "pooled_maximum_missing_pair_exposure": 0.3246315835381182,
+        "group_missing_pair_fraction": [
+          0.05128205128205128,
+          0.1282051282051282,
+          0.21794871794871795,
+          0.20512820512820512
+        ],
+        "group_missing_pair_counts": [
+          8,
+          20,
+          34,
+          32
+        ],
+        "support_size": 3,
+        "probability": [
+          0.0,
+          0.0,
+          0.692224184699715,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.30384288451433433,
+          0.0,
+          0.0039329307859505835
+        ]
+      }
+    },
+    {
+      "rho": 0.6,
+      "gamma": 0,
+      "probability": [
+        0.0,
+        0.0,
+        0.6908758518763026,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.3091241481236974,
+        0.0,
+        0.0
+      ],
+      "training_robust_value": -0.14240891850369594,
+      "solver_seconds": 0.002954958996269852,
+      "primal_residual": 1.3877787807814457e-17,
+      "development": {
+        "group_win_rates": [
+          0.4252534485589916,
+          0.3848540246872829,
+          0.44847930864605046,
+          0.4136405185154622
+        ],
+        "group_worst_opponent": [
+          12,
+          10,
+          2,
+          10
+        ],
+        "pooled_win_rate": 0.4936693530159095,
+        "pooled_worst_opponent": 12,
+        "worst_eligible_group_win_rate": 0.3848540246872829,
+        "worst_all_group_win_rate": 0.3848540246872829,
+        "eligible_groups": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "group_missing_pair_exposure_at_worst_opponent": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "group_maximum_missing_pair_exposure": [
+          0.0,
+          0.3091241481236974,
+          0.6908758518763026,
+          0.6908758518763026
+        ],
+        "pooled_missing_pair_exposure_at_worst_opponent": 0.0,
+        "pooled_maximum_missing_pair_exposure": 0.32581409729789207,
+        "group_missing_pair_fraction": [
+          0.05128205128205128,
+          0.1282051282051282,
+          0.21794871794871795,
+          0.20512820512820512
+        ],
+        "group_missing_pair_counts": [
+          8,
+          20,
+          34,
+          32
+        ],
+        "support_size": 2,
+        "probability": [
+          0.0,
+          0.0,
+          0.6908758518763026,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.3091241481236974,
+          0.0,
+          0.0
+        ]
+      }
+    },
+    {
+      "rho": 0.7,
+      "gamma": 0,
+      "probability": [
+        0.0,
+        0.0,
+        0.679230244507101,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.320769755492899,
+        0.0,
+        0.0
+      ],
+      "training_robust_value": -0.15788291183981953,
+      "solver_seconds": 0.002828042001056019,
+      "primal_residual": 4.859440243433925e-18,
+      "development": {
+        "group_win_rates": [
+          0.42557693765258053,
+          0.3867949592488165,
+          0.44653837408451685,
+          0.41509621943661235
+        ],
+        "group_worst_opponent": [
+          12,
+          10,
+          2,
+          10
+        ],
+        "pooled_win_rate": 0.4938230148435489,
+        "pooled_worst_opponent": 2,
+        "worst_eligible_group_win_rate": 0.3867949592488165,
+        "worst_all_group_win_rate": 0.3867949592488165,
+        "eligible_groups": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "group_missing_pair_exposure_at_worst_opponent": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "group_maximum_missing_pair_exposure": [
+          0.0,
+          0.320769755492899,
+          0.679230244507101,
+          0.679230244507101
+        ],
+        "pooled_missing_pair_exposure_at_worst_opponent": 0.0,
+        "pooled_maximum_missing_pair_exposure": 0.32553082576728987,
+        "group_missing_pair_fraction": [
+          0.05128205128205128,
+          0.1282051282051282,
+          0.21794871794871795,
+          0.20512820512820512
+        ],
+        "group_missing_pair_counts": [
+          8,
+          20,
+          34,
+          32
+        ],
+        "support_size": 2,
+        "probability": [
+          0.0,
+          0.0,
+          0.679230244507101,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.320769755492899,
+          0.0,
+          0.0
+        ]
+      }
+    },
+    {
+      "rho": 0.8,
+      "gamma": 0,
+      "probability": [
+        0.0,
+        0.0,
+        0.6591218572380629,
+        0.02216663724719464,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.31871150551474253,
+        0.0,
+        0.0
+      ],
+      "training_robust_value": -0.17071292816928002,
+      "solver_seconds": 0.0025427079963264987,
+      "primal_residual": 0,
+      "development": {
+        "group_win_rates": [
+          0.4329086431244744,
+          0.39014635712698953,
+          0.4468814157475429,
+          0.42130420738644125
+        ],
+        "group_worst_opponent": [
+          12,
+          10,
+          2,
+          10
+        ],
+        "pooled_win_rate": 0.4913996903685901,
+        "pooled_worst_opponent": 2,
+        "worst_eligible_group_win_rate": 0.39014635712698953,
+        "worst_all_group_win_rate": 0.39014635712698953,
+        "eligible_groups": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "group_missing_pair_exposure_at_worst_opponent": [
+          0.0,
+          0.02216663724719464,
+          0.02216663724719464,
+          0.0
+        ],
+        "group_maximum_missing_pair_exposure": [
+          0.02216663724719464,
+          0.31871150551474253,
+          0.6591218572380629,
+          0.6812884944852575
+        ],
+        "pooled_missing_pair_exposure_at_worst_opponent": 0.007388879082398213,
+        "pooled_maximum_missing_pair_exposure": 0.3181920122249009,
+        "group_missing_pair_fraction": [
+          0.05128205128205128,
+          0.1282051282051282,
+          0.21794871794871795,
+          0.20512820512820512
+        ],
+        "group_missing_pair_counts": [
+          8,
+          20,
+          34,
+          32
+        ],
+        "support_size": 3,
+        "probability": [
+          0.0,
+          0.0,
+          0.6591218572380629,
+          0.02216663724719464,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.31871150551474253,
+          0.0,
+          0.0
+        ]
+      }
+    },
+    {
+      "rho": 0.9,
+      "gamma": 0,
+      "probability": [
+        0.0,
+        0.0,
+        0.6563713896034391,
+        0.03271584690019508,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.3109127634963658,
+        0.0,
+        0.0
+      ],
+      "training_robust_value": -0.1727293130535366,
+      "solver_seconds": 0.0023540420006611384,
+      "primal_residual": 0,
+      "development": {
+        "group_win_rates": [
+          0.4362084146194085,
+          0.3906047683994268,
+          0.448181206083939,
+          0.4234062174496026
+        ],
+        "group_worst_opponent": [
+          12,
+          10,
+          2,
+          10
+        ],
+        "pooled_win_rate": 0.4903777344407578,
+        "pooled_worst_opponent": 2,
+        "worst_eligible_group_win_rate": 0.3906047683994268,
+        "worst_all_group_win_rate": 0.3906047683994268,
+        "eligible_groups": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "group_missing_pair_exposure_at_worst_opponent": [
+          0.0,
+          0.03271584690019508,
+          0.03271584690019508,
+          0.0
+        ],
+        "group_maximum_missing_pair_exposure": [
+          0.03271584690019508,
+          0.3109127634963658,
+          0.6563713896034391,
+          0.6890872365036342
+        ],
+        "pooled_missing_pair_exposure_at_worst_opponent": 0.010905282300065025,
+        "pooled_maximum_missing_pair_exposure": 0.31486530813741076,
+        "group_missing_pair_fraction": [
+          0.05128205128205128,
+          0.1282051282051282,
+          0.21794871794871795,
+          0.20512820512820512
+        ],
+        "group_missing_pair_counts": [
+          8,
+          20,
+          34,
+          32
+        ],
+        "support_size": 3,
+        "probability": [
+          0.0,
+          0.0,
+          0.6563713896034391,
+          0.03271584690019508,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.3109127634963658,
+          0.0,
+          0.0
+        ]
+      }
+    },
+    {
+      "rho": 1.0,
+      "gamma": 0,
+      "probability": [
+        0.0,
+        0.0,
+        0.6563713896034391,
+        0.03271584690019508,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.3109127634963658,
+        0.0,
+        0.0
+      ],
+      "training_robust_value": -0.1727293130535366,
+      "solver_seconds": 0.0025552910010446794,
+      "primal_residual": 0,
+      "development": {
+        "group_win_rates": [
+          0.4362084146194085,
+          0.3906047683994268,
+          0.448181206083939,
+          0.4234062174496026
+        ],
+        "group_worst_opponent": [
+          12,
+          10,
+          2,
+          10
+        ],
+        "pooled_win_rate": 0.4903777344407578,
+        "pooled_worst_opponent": 2,
+        "worst_eligible_group_win_rate": 0.3906047683994268,
+        "worst_all_group_win_rate": 0.3906047683994268,
+        "eligible_groups": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "group_missing_pair_exposure_at_worst_opponent": [
+          0.0,
+          0.03271584690019508,
+          0.03271584690019508,
+          0.0
+        ],
+        "group_maximum_missing_pair_exposure": [
+          0.03271584690019508,
+          0.3109127634963658,
+          0.6563713896034391,
+          0.6890872365036342
+        ],
+        "pooled_missing_pair_exposure_at_worst_opponent": 0.010905282300065025,
+        "pooled_maximum_missing_pair_exposure": 0.31486530813741076,
+        "group_missing_pair_fraction": [
+          0.05128205128205128,
+          0.1282051282051282,
+          0.21794871794871795,
+          0.20512820512820512
+        ],
+        "group_missing_pair_counts": [
+          8,
+          20,
+          34,
+          32
+        ],
+        "support_size": 3,
+        "probability": [
+          0.0,
+          0.0,
+          0.6563713896034391,
+          0.03271584690019508,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.3109127634963658,
+          0.0,
+          0.0
+        ]
+      }
+    },
+    {
+      "rho": 0.0,
+      "gamma": 0.25,
+      "probability": [
+        0.0,
+        0.0,
+        0.7539879870594874,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.06877177422504935,
+        0.0,
+        0.1772402387154632
+      ],
+      "training_robust_value": -0.024193316374547615,
+      "solver_seconds": 0.002214583000750281,
+      "primal_residual": 2.817331832662496e-17,
+      "development": {
+        "group_win_rates": [
+          0.43334701362142886,
+          0.3566113116185391,
+          0.4564076229006152,
+          0.3976951271304976
+        ],
+        "group_worst_opponent": [
+          12,
+          10,
+          11,
+          10
+        ],
+        "pooled_win_rate": 0.48556736206454604,
+        "pooled_worst_opponent": 12,
+        "worst_eligible_group_win_rate": 0.3566113116185391,
+        "worst_all_group_win_rate": 0.3566113116185391,
+        "eligible_groups": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "group_missing_pair_exposure_at_worst_opponent": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "group_maximum_missing_pair_exposure": [
+          0.0,
+          0.06877177422504935,
+          0.7539879870594874,
+          0.7539879870594874
+        ],
+        "pooled_missing_pair_exposure_at_worst_opponent": 0.0,
+        "pooled_maximum_missing_pair_exposure": 0.27258042682090294,
+        "group_missing_pair_fraction": [
+          0.05128205128205128,
+          0.1282051282051282,
+          0.21794871794871795,
+          0.20512820512820512
+        ],
+        "group_missing_pair_counts": [
+          8,
+          20,
+          34,
+          32
+        ],
+        "support_size": 3,
+        "probability": [
+          0.0,
+          0.0,
+          0.7539879870594874,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.06877177422504935,
+          0.0,
+          0.1772402387154632
+        ]
+      }
+    },
+    {
+      "rho": 0.1,
+      "gamma": 0.25,
+      "probability": [
+        0.0,
+        0.0,
+        0.5687036099533883,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.2993961288637818,
+        0.0,
+        0.13190026118282988
+      ],
+      "training_robust_value": -0.06548522349854453,
+      "solver_seconds": 0.002918999998655636,
+      "primal_residual": 5.551115123125783e-17,
+      "development": {
+        "group_win_rates": [
+          0.4171255798936622,
+          0.3920260388894856,
+          0.42811726832556474,
+          0.4229165823384251
+        ],
+        "group_worst_opponent": [
+          11,
+          10,
+          2,
+          10
+        ],
+        "pooled_win_rate": 0.4960475892423071,
+        "pooled_worst_opponent": 12,
+        "worst_eligible_group_win_rate": 0.3920260388894856,
+        "worst_all_group_win_rate": 0.3920260388894856,
+        "eligible_groups": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "group_missing_pair_exposure_at_worst_opponent": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "group_maximum_missing_pair_exposure": [
+          0.0,
+          0.2993961288637818,
+          0.5687036099533883,
+          0.5687036099533883
+        ],
+        "pooled_missing_pair_exposure_at_worst_opponent": 0.0,
+        "pooled_maximum_missing_pair_exposure": 0.2820839710657935,
+        "group_missing_pair_fraction": [
+          0.05128205128205128,
+          0.1282051282051282,
+          0.21794871794871795,
+          0.20512820512820512
+        ],
+        "group_missing_pair_counts": [
+          8,
+          20,
+          34,
+          32
+        ],
+        "support_size": 3,
+        "probability": [
+          0.0,
+          0.0,
+          0.5687036099533883,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.2993961288637818,
+          0.0,
+          0.13190026118282988
+        ]
+      }
+    },
+    {
+      "rho": 0.2,
+      "gamma": 0.25,
+      "probability": [
+        0.0,
+        0.0,
+        0.3932964514074118,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.30578504507165294,
+        0.0,
+        0.3009185035209353
+      ],
+      "training_robust_value": -0.09624644180128034,
+      "solver_seconds": 0.0028288749963394366,
+      "primal_residual": 5.551115123125783e-17,
+      "development": {
+        "group_win_rates": [
+          0.3738061999411574,
+          0.40435874108000447,
+          0.3988827419012353,
+          0.4371598297776674
+        ],
+        "group_worst_opponent": [
+          11,
+          10,
+          2,
+          10
+        ],
+        "pooled_win_rate": 0.49914439089722784,
+        "pooled_worst_opponent": 10,
+        "worst_eligible_group_win_rate": 0.3738061999411574,
+        "worst_all_group_win_rate": 0.3738061999411574,
+        "eligible_groups": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "group_missing_pair_exposure_at_worst_opponent": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "group_maximum_missing_pair_exposure": [
+          0.0,
+          0.30578504507165294,
+          0.3932964514074118,
+          0.3932964514074118
+        ],
+        "pooled_missing_pair_exposure_at_worst_opponent": 0.0,
+        "pooled_maximum_missing_pair_exposure": 0.22558915088317058,
+        "group_missing_pair_fraction": [
+          0.05128205128205128,
+          0.1282051282051282,
+          0.21794871794871795,
+          0.20512820512820512
+        ],
+        "group_missing_pair_counts": [
+          8,
+          20,
+          34,
+          32
+        ],
+        "support_size": 3,
+        "probability": [
+          0.0,
+          0.0,
+          0.3932964514074118,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.30578504507165294,
+          0.0,
+          0.3009185035209353
+        ]
+      }
+    },
+    {
+      "rho": 0.3,
+      "gamma": 0.25,
+      "probability": [
+        0.0,
+        0.0,
+        0.3749570790254084,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.3381562157903998,
+        0.0,
+        0.2868867051841918
+      ],
+      "training_robust_value": -0.12666185768686006,
+      "solver_seconds": 0.0033255000016652048,
+      "primal_residual": 5.898059818321144e-17,
+      "development": {
+        "group_win_rates": [
+          0.3719189544055521,
+          0.4088184829773461,
+          0.39582617983756807,
+          0.44009006034072434
+        ],
+        "group_worst_opponent": [
+          11,
+          10,
+          2,
+          10
+        ],
+        "pooled_win_rate": 0.49918428786017527,
+        "pooled_worst_opponent": 10,
+        "worst_eligible_group_win_rate": 0.3719189544055521,
+        "worst_all_group_win_rate": 0.3719189544055521,
+        "eligible_groups": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "group_missing_pair_exposure_at_worst_opponent": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "group_maximum_missing_pair_exposure": [
+          0.0,
+          0.3381562157903998,
+          0.3749570790254084,
+          0.3749570790254084
+        ],
+        "pooled_missing_pair_exposure_at_worst_opponent": 0.0,
+        "pooled_maximum_missing_pair_exposure": 0.22947901014009753,
+        "group_missing_pair_fraction": [
+          0.05128205128205128,
+          0.1282051282051282,
+          0.21794871794871795,
+          0.20512820512820512
+        ],
+        "group_missing_pair_counts": [
+          8,
+          20,
+          34,
+          32
+        ],
+        "support_size": 3,
+        "probability": [
+          0.0,
+          0.0,
+          0.3749570790254084,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.3381562157903998,
+          0.0,
+          0.2868867051841918
+        ]
+      }
+    },
+    {
+      "rho": 0.4,
+      "gamma": 0.25,
+      "probability": [
+        0.0,
+        0.0,
+        0.621552742849392,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.3079629998937607,
+        0.0,
+        0.07048425725684747
+      ],
+      "training_robust_value": -0.15165973655717355,
+      "solver_seconds": 0.002842041001713369,
+      "primal_residual": 2.7755575615628914e-17,
+      "development": {
+        "group_win_rates": [
+          0.431051769036828,
+          0.3893594504660833,
+          0.4369254571415653,
+          0.4191020772685148
+        ],
+        "group_worst_opponent": [
+          11,
+          10,
+          2,
+          10
+        ],
+        "pooled_win_rate": 0.49514090981103204,
+        "pooled_worst_opponent": 12,
+        "worst_eligible_group_win_rate": 0.3893594504660833,
+        "worst_all_group_win_rate": 0.3893594504660833,
+        "eligible_groups": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "group_missing_pair_exposure_at_worst_opponent": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "group_maximum_missing_pair_exposure": [
+          0.0,
+          0.3079629998937607,
+          0.621552742849392,
+          0.621552742849392
+        ],
+        "pooled_missing_pair_exposure_at_worst_opponent": 0.0,
+        "pooled_maximum_missing_pair_exposure": 0.3023475890250765,
+        "group_missing_pair_fraction": [
+          0.05128205128205128,
+          0.1282051282051282,
+          0.21794871794871795,
+          0.20512820512820512
+        ],
+        "group_missing_pair_counts": [
+          8,
+          20,
+          34,
+          32
+        ],
+        "support_size": 3,
+        "probability": [
+          0.0,
+          0.0,
+          0.621552742849392,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.3079629998937607,
+          0.0,
+          0.07048425725684747
+        ]
+      }
+    },
+    {
+      "rho": 0.5,
+      "gamma": 0.25,
+      "probability": [
+        0.0,
+        0.0,
+        0.6293153699531414,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.30334890190001995,
+        0.0,
+        0.06733572814683875
+      ],
+      "training_robust_value": -0.17507232449497157,
+      "solver_seconds": 0.002735125002800487,
+      "primal_residual": 9.71445146547012e-17,
+      "development": {
+        "group_win_rates": [
+          0.43070433573168154,
+          0.3883805321931259,
+          0.43821922832552357,
+          0.41827486384009194
+        ],
+        "group_worst_opponent": [
+          12,
+          10,
+          2,
+          10
+        ],
+        "pooled_win_rate": 0.49484323795630053,
+        "pooled_worst_opponent": 12,
+        "worst_eligible_group_win_rate": 0.3883805321931259,
+        "worst_all_group_win_rate": 0.3883805321931259,
+        "eligible_groups": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "group_missing_pair_exposure_at_worst_opponent": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "group_maximum_missing_pair_exposure": [
+          0.0,
+          0.30334890190001995,
+          0.6293153699531414,
+          0.6293153699531414
+        ],
+        "pooled_missing_pair_exposure_at_worst_opponent": 0.0,
+        "pooled_maximum_missing_pair_exposure": 0.30350933354447673,
+        "group_missing_pair_fraction": [
+          0.05128205128205128,
+          0.1282051282051282,
+          0.21794871794871795,
+          0.20512820512820512
+        ],
+        "group_missing_pair_counts": [
+          8,
+          20,
+          34,
+          32
+        ],
+        "support_size": 3,
+        "probability": [
+          0.0,
+          0.0,
+          0.6293153699531414,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.30334890190001995,
+          0.0,
+          0.06733572814683875
+        ]
+      }
+    },
+    {
+      "rho": 0.6,
+      "gamma": 0.25,
+      "probability": [
+        0.0,
+        0.0,
+        0.6364071248161428,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.30605479985154294,
+        0.0,
+        0.057538075332314254
+      ],
+      "training_robust_value": -0.18968157231087104,
+      "solver_seconds": 0.002803875002427958,
+      "primal_residual": 5.551115123125783e-17,
+      "development": {
+        "group_win_rates": [
+          0.42996302849579127,
+          0.3881783383307448,
+          0.43940118746935714,
+          0.41783374233742243
+        ],
+        "group_worst_opponent": [
+          12,
+          10,
+          2,
+          10
+        ],
+        "pooled_win_rate": 0.49476516696296413,
+        "pooled_worst_opponent": 12,
+        "worst_eligible_group_win_rate": 0.3881783383307448,
+        "worst_all_group_win_rate": 0.3881783383307448,
+        "eligible_groups": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "group_missing_pair_exposure_at_worst_opponent": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "group_maximum_missing_pair_exposure": [
+          0.0,
+          0.30605479985154294,
+          0.6364071248161428,
+          0.6364071248161428
+        ],
+        "pooled_missing_pair_exposure_at_worst_opponent": 0.0,
+        "pooled_maximum_missing_pair_exposure": 0.3067093986766235,
+        "group_missing_pair_fraction": [
+          0.05128205128205128,
+          0.1282051282051282,
+          0.21794871794871795,
+          0.20512820512820512
+        ],
+        "group_missing_pair_counts": [
+          8,
+          20,
+          34,
+          32
+        ],
+        "support_size": 3,
+        "probability": [
+          0.0,
+          0.0,
+          0.6364071248161428,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.30605479985154294,
+          0.0,
+          0.057538075332314254
+        ]
+      }
+    },
+    {
+      "rho": 0.7,
+      "gamma": 0.25,
+      "probability": [
+        0.0,
+        0.0,
+        0.6400532638058839,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.31465572837169925,
+        0.0,
+        0.045291007822416796
+      ],
+      "training_robust_value": -0.20278896874160746,
+      "solver_seconds": 0.0026691249950090423,
+      "primal_residual": 5.551115123125783e-17,
+      "development": {
+        "group_win_rates": [
+          0.4291813542177486,
+          0.388795355250111,
+          0.44000887730098065,
+          0.4179346598505183
+        ],
+        "group_worst_opponent": [
+          12,
+          10,
+          2,
+          10
+        ],
+        "pooled_win_rate": 0.4949234164364368,
+        "pooled_worst_opponent": 2,
+        "worst_eligible_group_win_rate": 0.388795355250111,
+        "worst_all_group_win_rate": 0.388795355250111,
+        "eligible_groups": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "group_missing_pair_exposure_at_worst_opponent": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "group_maximum_missing_pair_exposure": [
+          0.0,
+          0.31465572837169925,
+          0.6400532638058839,
+          0.6400532638058839
+        ],
+        "pooled_missing_pair_exposure_at_worst_opponent": 0.0,
+        "pooled_maximum_missing_pair_exposure": 0.3105825427384414,
+        "group_missing_pair_fraction": [
+          0.05128205128205128,
+          0.1282051282051282,
+          0.21794871794871795,
+          0.20512820512820512
+        ],
+        "group_missing_pair_counts": [
+          8,
+          20,
+          34,
+          32
+        ],
+        "support_size": 3,
+        "probability": [
+          0.0,
+          0.0,
+          0.6400532638058839,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.31465572837169925,
+          0.0,
+          0.045291007822416796
+        ]
+      }
+    },
+    {
+      "rho": 0.8,
+      "gamma": 0.25,
+      "probability": [
+        0.0,
+        0.0,
+        0.6268539570758407,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.3324411243672189,
+        0.0,
+        0.04070491855694042
+      ],
+      "training_robust_value": -0.21362108854263234,
+      "solver_seconds": 0.0026905419945251197,
+      "primal_residual": 2.498001805406602e-16,
+      "development": {
+        "group_win_rates": [
+          0.42929321888994554,
+          0.3914538486316659,
+          0.43780899284597347,
+          0.4197930317947499
+        ],
+        "group_worst_opponent": [
+          12,
+          10,
+          2,
+          10
+        ],
+        "pooled_win_rate": 0.4944814244041114,
+        "pooled_worst_opponent": 2,
+        "worst_eligible_group_win_rate": 0.3914538486316659,
+        "worst_all_group_win_rate": 0.3914538486316659,
+        "eligible_groups": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "group_missing_pair_exposure_at_worst_opponent": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "group_maximum_missing_pair_exposure": [
+          0.0,
+          0.3324411243672189,
+          0.6268539570758407,
+          0.6268539570758407
+        ],
+        "pooled_missing_pair_exposure_at_worst_opponent": 0.0,
+        "pooled_maximum_missing_pair_exposure": 0.31167862141983527,
+        "group_missing_pair_fraction": [
+          0.05128205128205128,
+          0.1282051282051282,
+          0.21794871794871795,
+          0.20512820512820512
+        ],
+        "group_missing_pair_counts": [
+          8,
+          20,
+          34,
+          32
+        ],
+        "support_size": 3,
+        "probability": [
+          0.0,
+          0.0,
+          0.6268539570758407,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.3324411243672189,
+          0.0,
+          0.04070491855694042
+        ]
+      }
+    },
+    {
+      "rho": 0.9,
+      "gamma": 0.25,
+      "probability": [
+        0.0,
+        0.001436940522663245,
+        0.6225362251893631,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.3346078850901182,
+        0.0,
+        0.04141894919785538
+      ],
+      "training_robust_value": -0.21562162732118578,
+      "solver_seconds": 0.002648499998031184,
+      "primal_residual": 2.7755575615628914e-17,
+      "development": {
+        "group_win_rates": [
+          0.42946733880646587,
+          0.39167098539185496,
+          0.4373288609520044,
+          0.42006080225522563
+        ],
+        "group_worst_opponent": [
+          12,
+          10,
+          2,
+          10
+        ],
+        "pooled_win_rate": 0.4943297938535301,
+        "pooled_worst_opponent": 2,
+        "worst_eligible_group_win_rate": 0.39167098539185496,
+        "worst_all_group_win_rate": 0.39167098539185496,
+        "eligible_groups": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "group_missing_pair_exposure_at_worst_opponent": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "group_maximum_missing_pair_exposure": [
+          0.0,
+          0.3346078850901182,
+          0.6239731657120264,
+          0.6239731657120264
+        ],
+        "pooled_missing_pair_exposure_at_worst_opponent": 0.00021877743092800757,
+        "pooled_maximum_missing_pair_exposure": 0.31138790621563994,
+        "group_missing_pair_fraction": [
+          0.05128205128205128,
+          0.1282051282051282,
+          0.21794871794871795,
+          0.20512820512820512
+        ],
+        "group_missing_pair_counts": [
+          8,
+          20,
+          34,
+          32
+        ],
+        "support_size": 4,
+        "probability": [
+          0.0,
+          0.001436940522663245,
+          0.6225362251893631,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.3346078850901182,
+          0.0,
+          0.04141894919785538
+        ]
+      }
+    },
+    {
+      "rho": 1.0,
+      "gamma": 0.25,
+      "probability": [
+        0.0,
+        0.001436940522663245,
+        0.6225362251893631,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.3346078850901182,
+        0.0,
+        0.04141894919785538
+      ],
+      "training_robust_value": -0.21562162732118578,
+      "solver_seconds": 0.0028041249970556237,
+      "primal_residual": 2.7755575615628914e-17,
+      "development": {
+        "group_win_rates": [
+          0.42946733880646587,
+          0.39167098539185496,
+          0.4373288609520044,
+          0.42006080225522563
+        ],
+        "group_worst_opponent": [
+          12,
+          10,
+          2,
+          10
+        ],
+        "pooled_win_rate": 0.4943297938535301,
+        "pooled_worst_opponent": 2,
+        "worst_eligible_group_win_rate": 0.39167098539185496,
+        "worst_all_group_win_rate": 0.39167098539185496,
+        "eligible_groups": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "group_missing_pair_exposure_at_worst_opponent": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "group_maximum_missing_pair_exposure": [
+          0.0,
+          0.3346078850901182,
+          0.6239731657120264,
+          0.6239731657120264
+        ],
+        "pooled_missing_pair_exposure_at_worst_opponent": 0.00021877743092800757,
+        "pooled_maximum_missing_pair_exposure": 0.31138790621563994,
+        "group_missing_pair_fraction": [
+          0.05128205128205128,
+          0.1282051282051282,
+          0.21794871794871795,
+          0.20512820512820512
+        ],
+        "group_missing_pair_counts": [
+          8,
+          20,
+          34,
+          32
+        ],
+        "support_size": 4,
+        "probability": [
+          0.0,
+          0.001436940522663245,
+          0.6225362251893631,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.3346078850901182,
+          0.0,
+          0.04141894919785538
+        ]
+      }
+    },
+    {
+      "rho": 0.0,
+      "gamma": 0.5,
+      "probability": [
+        0.0,
+        0.0,
+        0.5211807102640361,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.19103057737689005,
+        0.0,
+        0.28778871235907383
+      ],
+      "training_robust_value": -0.07461982316696497,
+      "solver_seconds": 0.0024325000049429946,
+      "primal_residual": 4.042321299045607e-17,
+      "development": {
+        "group_win_rates": [
+          0.3962143923474165,
+          0.38435767705341994,
+          0.42019678504400604,
+          0.42177110610976487
+        ],
+        "group_worst_opponent": [
+          11,
+          10,
+          2,
+          10
+        ],
+        "pooled_win_rate": 0.4940431814981756,
+        "pooled_worst_opponent": 12,
+        "worst_eligible_group_win_rate": 0.38435767705341994,
+        "worst_all_group_win_rate": 0.38435767705341994,
+        "eligible_groups": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "group_missing_pair_exposure_at_worst_opponent": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "group_maximum_missing_pair_exposure": [
+          0.0,
+          0.19103057737689005,
+          0.5211807102640361,
+          0.5211807102640361
+        ],
+        "pooled_missing_pair_exposure_at_worst_opponent": 0.0,
+        "pooled_maximum_missing_pair_exposure": 0.232757072826997,
+        "group_missing_pair_fraction": [
+          0.05128205128205128,
+          0.1282051282051282,
+          0.21794871794871795,
+          0.20512820512820512
+        ],
+        "group_missing_pair_counts": [
+          8,
+          20,
+          34,
+          32
+        ],
+        "support_size": 3,
+        "probability": [
+          0.0,
+          0.0,
+          0.5211807102640361,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.19103057737689005,
+          0.0,
+          0.28778871235907383
+        ]
+      }
+    },
+    {
+      "rho": 0.1,
+      "gamma": 0.5,
+      "probability": [
+        0.0,
+        0.0,
+        0.4604301474803223,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.2922558769601318,
+        0.0,
+        0.24731397555954593
+      ],
+      "training_robust_value": -0.1044747945657075,
+      "solver_seconds": 0.0027812080006697215,
+      "primal_residual": 1.249000902703301e-16,
+      "development": {
+        "group_win_rates": [
+          0.3894621932834249,
+          0.3985302445306584,
+          0.4100716912467204,
+          0.431204687221344
+        ],
+        "group_worst_opponent": [
+          11,
+          10,
+          2,
+          10
+        ],
+        "pooled_win_rate": 0.4981967554948468,
+        "pooled_worst_opponent": 12,
+        "worst_eligible_group_win_rate": 0.3894621932834249,
+        "worst_all_group_win_rate": 0.3894621932834249,
+        "eligible_groups": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "group_missing_pair_exposure_at_worst_opponent": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "group_maximum_missing_pair_exposure": [
+          0.0,
+          0.2922558769601318,
+          0.4604301474803223,
+          0.4604301474803223
+        ],
+        "pooled_missing_pair_exposure_at_worst_opponent": 0.0,
+        "pooled_maximum_missing_pair_exposure": 0.2437864147432833,
+        "group_missing_pair_fraction": [
+          0.05128205128205128,
+          0.1282051282051282,
+          0.21794871794871795,
+          0.20512820512820512
+        ],
+        "group_missing_pair_counts": [
+          8,
+          20,
+          34,
+          32
+        ],
+        "support_size": 3,
+        "probability": [
+          0.0,
+          0.0,
+          0.4604301474803223,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.2922558769601318,
+          0.0,
+          0.24731397555954593
+        ]
+      }
+    },
+    {
+      "rho": 0.2,
+      "gamma": 0.5,
+      "probability": [
+        0.0,
+        0.0,
+        0.41450689371181487,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.32160614969372153,
+        0.0,
+        0.26388695659446365
+      ],
+      "training_robust_value": -0.13486373636317542,
+      "solver_seconds": 0.003165208996506408,
+      "primal_residual": 2.7755575615628914e-17,
+      "development": {
+        "group_win_rates": [
+          0.3804272359024305,
+          0.40452682205525115,
+          0.4024178156186358,
+          0.4361917766226384
+        ],
+        "group_worst_opponent": [
+          11,
+          10,
+          2,
+          10
+        ],
+        "pooled_win_rate": 0.49953238386331533,
+        "pooled_worst_opponent": 2,
+        "worst_eligible_group_win_rate": 0.3804272359024305,
+        "worst_all_group_win_rate": 0.3804272359024305,
+        "eligible_groups": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "group_missing_pair_exposure_at_worst_opponent": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "group_maximum_missing_pair_exposure": [
+          0.0,
+          0.32160614969372153,
+          0.41450689371181487,
+          0.41450689371181487
+        ],
+        "pooled_missing_pair_exposure_at_worst_opponent": 0.0,
+        "pooled_maximum_missing_pair_exposure": 0.23754816217866484,
+        "group_missing_pair_fraction": [
+          0.05128205128205128,
+          0.1282051282051282,
+          0.21794871794871795,
+          0.20512820512820512
+        ],
+        "group_missing_pair_counts": [
+          8,
+          20,
+          34,
+          32
+        ],
+        "support_size": 3,
+        "probability": [
+          0.0,
+          0.0,
+          0.41450689371181487,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.32160614969372153,
+          0.0,
+          0.26388695659446365
+        ]
+      }
+    },
+    {
+      "rho": 0.3,
+      "gamma": 0.5,
+      "probability": [
+        0.0,
+        0.0,
+        0.39304761597948035,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.3359627044376927,
+        0.0,
+        0.27098967958282694
+      ],
+      "training_robust_value": -0.1660938956022961,
+      "solver_seconds": 0.0030040420024306513,
+      "primal_residual": 2.914335439641036e-16,
+      "development": {
+        "group_win_rates": [
+          0.3762587960313445,
+          0.40739309604513724,
+          0.3988412693299134,
+          0.43855133529425466
+        ],
+        "group_worst_opponent": [
+          11,
+          10,
+          2,
+          10
+        ],
+        "pooled_win_rate": 0.4994100288071448,
+        "pooled_worst_opponent": 2,
+        "worst_eligible_group_win_rate": 0.3762587960313445,
+        "worst_all_group_win_rate": 0.3762587960313445,
+        "eligible_groups": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "group_missing_pair_exposure_at_worst_opponent": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "group_maximum_missing_pair_exposure": [
+          0.0,
+          0.3359627044376927,
+          0.39304761597948035,
+          0.39304761597948035
+        ],
+        "pooled_missing_pair_exposure_at_worst_opponent": 0.0,
+        "pooled_maximum_missing_pair_exposure": 0.23483137435543813,
+        "group_missing_pair_fraction": [
+          0.05128205128205128,
+          0.1282051282051282,
+          0.21794871794871795,
+          0.20512820512820512
+        ],
+        "group_missing_pair_counts": [
+          8,
+          20,
+          34,
+          32
+        ],
+        "support_size": 3,
+        "probability": [
+          0.0,
+          0.0,
+          0.39304761597948035,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.3359627044376927,
+          0.0,
+          0.27098967958282694
+        ]
+      }
+    },
+    {
+      "rho": 0.4,
+      "gamma": 0.5,
+      "probability": [
+        0.0,
+        0.0,
+        0.4793752778454041,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.3257905991025329,
+        0.0,
+        0.19483412305206307
+      ],
+      "training_robust_value": -0.19733184266525564,
+      "solver_seconds": 0.00269754199689487,
+      "primal_residual": 1.1102230246251565e-16,
+      "development": {
+        "group_win_rates": [
+          0.3969930360532288,
+          0.400620708053893,
+          0.413229212974234,
+          0.43122199376695797
+        ],
+        "group_worst_opponent": [
+          11,
+          10,
+          2,
+          10
+        ],
+        "pooled_win_rate": 0.49795358655347194,
+        "pooled_worst_opponent": 2,
+        "worst_eligible_group_win_rate": 0.3969930360532288,
+        "worst_all_group_win_rate": 0.3969930360532288,
+        "eligible_groups": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "group_missing_pair_exposure_at_worst_opponent": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "group_maximum_missing_pair_exposure": [
+          0.0,
+          0.3257905991025329,
+          0.4793752778454041,
+          0.4793752778454041
+        ],
+        "pooled_missing_pair_exposure_at_worst_opponent": 0.0,
+        "pooled_maximum_missing_pair_exposure": 0.2604639894549264,
+        "group_missing_pair_fraction": [
+          0.05128205128205128,
+          0.1282051282051282,
+          0.21794871794871795,
+          0.20512820512820512
+        ],
+        "group_missing_pair_counts": [
+          8,
+          20,
+          34,
+          32
+        ],
+        "support_size": 3,
+        "probability": [
+          0.0,
+          0.0,
+          0.4793752778454041,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.3257905991025329,
+          0.0,
+          0.19483412305206307
+        ]
+      }
+    },
+    {
+      "rho": 0.5,
+      "gamma": 0.5,
+      "probability": [
+        0.0,
+        0.0,
+        0.4418880894371198,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.33676128654109366,
+        0.0,
+        0.22135062402178657
+      ],
+      "training_robust_value": -0.2280663733241957,
+      "solver_seconds": 0.0027857919994858094,
+      "primal_residual": 3.469446951953614e-17,
+      "development": {
+        "group_win_rates": [
+          0.3885354629043711,
+          0.4042169226916347,
+          0.40698134823952,
+          0.43470259681936974
+        ],
+        "group_worst_opponent": [
+          11,
+          10,
+          2,
+          10
+        ],
+        "pooled_win_rate": 0.49831764717301097,
+        "pooled_worst_opponent": 2,
+        "worst_eligible_group_win_rate": 0.3885354629043711,
+        "worst_all_group_win_rate": 0.3885354629043711,
+        "eligible_groups": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "group_missing_pair_exposure_at_worst_opponent": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "group_maximum_missing_pair_exposure": [
+          0.0,
+          0.33676128654109366,
+          0.4418880894371198,
+          0.4418880894371198
+        ],
+        "pooled_missing_pair_exposure_at_worst_opponent": 0.0,
+        "pooled_maximum_missing_pair_exposure": 0.2513583012390356,
+        "group_missing_pair_fraction": [
+          0.05128205128205128,
+          0.1282051282051282,
+          0.21794871794871795,
+          0.20512820512820512
+        ],
+        "group_missing_pair_counts": [
+          8,
+          20,
+          34,
+          32
+        ],
+        "support_size": 3,
+        "probability": [
+          0.0,
+          0.0,
+          0.4418880894371198,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.33676128654109366,
+          0.0,
+          0.22135062402178657
+        ]
+      }
+    },
+    {
+      "rho": 0.6,
+      "gamma": 0.5,
+      "probability": [
+        0.0,
+        0.0037072211775656615,
+        0.4090445338191605,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.335771861884224,
+        0.0,
+        0.2514763831190499
+      ],
+      "training_robust_value": -0.24278835503400453,
+      "solver_seconds": 0.002767165999102872,
+      "primal_residual": 5.551115123125783e-17,
+      "development": {
+        "group_win_rates": [
+          0.3805510570432726,
+          0.40556610636496526,
+          0.4021252924994544,
+          0.43682081838911446
+        ],
+        "group_worst_opponent": [
+          11,
+          10,
+          2,
+          10
+        ],
+        "pooled_win_rate": 0.498666810679527,
+        "pooled_worst_opponent": 2,
+        "worst_eligible_group_win_rate": 0.3805510570432726,
+        "worst_all_group_win_rate": 0.3805510570432726,
+        "eligible_groups": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "group_missing_pair_exposure_at_worst_opponent": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "group_maximum_missing_pair_exposure": [
+          0.0,
+          0.335771861884224,
+          0.4127517549967262,
+          0.4127517549967262
+        ],
+        "pooled_missing_pair_exposure_at_worst_opponent": 0.0005644327738816187,
+        "pooled_maximum_missing_pair_exposure": 0.24134044862619597,
+        "group_missing_pair_fraction": [
+          0.05128205128205128,
+          0.1282051282051282,
+          0.21794871794871795,
+          0.20512820512820512
+        ],
+        "group_missing_pair_counts": [
+          8,
+          20,
+          34,
+          32
+        ],
+        "support_size": 4,
+        "probability": [
+          0.0,
+          0.0037072211775656615,
+          0.4090445338191605,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.335771861884224,
+          0.0,
+          0.2514763831190499
+        ]
+      }
+    },
+    {
+      "rho": 0.7,
+      "gamma": 0.5,
+      "probability": [
+        0.0,
+        0.012828480695621059,
+        0.40698713473628484,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.3308938865073234,
+        0.0,
+        0.24929049806077078
+      ],
+      "training_robust_value": -0.25399992698535584,
+      "solver_seconds": 0.002609374998428393,
+      "primal_residual": 5.551115123125783e-17,
+      "development": {
+        "group_win_rates": [
+          0.3803903142843166,
+          0.40339121686252244,
+          0.4033026025719843,
+          0.43565714176653797
+        ],
+        "group_worst_opponent": [
+          11,
+          10,
+          2,
+          10
+        ],
+        "pooled_win_rate": 0.49791733078752587,
+        "pooled_worst_opponent": 2,
+        "worst_eligible_group_win_rate": 0.3803903142843166,
+        "worst_all_group_win_rate": 0.3803903142843166,
+        "eligible_groups": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "group_missing_pair_exposure_at_worst_opponent": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "group_maximum_missing_pair_exposure": [
+          0.0,
+          0.3308938865073234,
+          0.4198156154319059,
+          0.4198156154319059
+        ],
+        "pooled_missing_pair_exposure_at_worst_opponent": 0.0019531650788828458,
+        "pooled_maximum_missing_pair_exposure": 0.24218773043406946,
+        "group_missing_pair_fraction": [
+          0.05128205128205128,
+          0.1282051282051282,
+          0.21794871794871795,
+          0.20512820512820512
+        ],
+        "group_missing_pair_counts": [
+          8,
+          20,
+          34,
+          32
+        ],
+        "support_size": 4,
+        "probability": [
+          0.0,
+          0.012828480695621059,
+          0.40698713473628484,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.3308938865073234,
+          0.0,
+          0.24929049806077078
+        ]
+      }
+    },
+    {
+      "rho": 0.8,
+      "gamma": 0.5,
+      "probability": [
+        0.0,
+        0.010168543895933007,
+        0.4023390065417558,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.3419135707062664,
+        0.0,
+        0.24557887885604485
+      ],
+      "training_robust_value": -0.25961538009524715,
+      "solver_seconds": 0.0026456249979673885,
+      "primal_residual": 1.3248950547772864e-16,
+      "development": {
+        "group_win_rates": [
+          0.37992492785228893,
+          0.405335047855323,
+          0.4020845917396148,
+          0.4368501905546533
+        ],
+        "group_worst_opponent": [
+          11,
+          10,
+          2,
+          10
+        ],
+        "pooled_win_rate": 0.49785672294884437,
+        "pooled_worst_opponent": 2,
+        "worst_eligible_group_win_rate": 0.37992492785228893,
+        "worst_all_group_win_rate": 0.37992492785228893,
+        "eligible_groups": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "group_missing_pair_exposure_at_worst_opponent": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "group_maximum_missing_pair_exposure": [
+          0.0,
+          0.3419135707062664,
+          0.41250755043768883,
+          0.41250755043768883
+        ],
+        "pooled_missing_pair_exposure_at_worst_opponent": 0.001548183710281692,
+        "pooled_maximum_missing_pair_exposure": 0.24315689046323807,
+        "group_missing_pair_fraction": [
+          0.05128205128205128,
+          0.1282051282051282,
+          0.21794871794871795,
+          0.20512820512820512
+        ],
+        "group_missing_pair_counts": [
+          8,
+          20,
+          34,
+          32
+        ],
+        "support_size": 4,
+        "probability": [
+          0.0,
+          0.010168543895933007,
+          0.4023390065417558,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.3419135707062664,
+          0.0,
+          0.24557887885604485
+        ]
+      }
+    },
+    {
+      "rho": 0.9,
+      "gamma": 0.5,
+      "probability": [
+        0.0,
+        0.0211574701690826,
+        0.4097577010670194,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.33643484930327267,
+        0.0,
+        0.23264997946062546
+      ],
+      "training_robust_value": -0.26261329122267235,
+      "solver_seconds": 0.0025671249968581833,
+      "primal_residual": 5.551115123125783e-17,
+      "development": {
+        "group_win_rates": [
+          0.3822387852227844,
+          0.4020948108253761,
+          0.4051525285393503,
+          0.4346790432720501
+        ],
+        "group_worst_opponent": [
+          11,
+          10,
+          2,
+          10
+        ],
+        "pooled_win_rate": 0.4967227373793761,
+        "pooled_worst_opponent": 2,
+        "worst_eligible_group_win_rate": 0.3822387852227844,
+        "worst_all_group_win_rate": 0.3822387852227844,
+        "eligible_groups": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "group_missing_pair_exposure_at_worst_opponent": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "group_maximum_missing_pair_exposure": [
+          0.0,
+          0.33643484930327267,
+          0.430915171236102,
+          0.430915171236102
+        ],
+        "pooled_missing_pair_exposure_at_worst_opponent": 0.003221272485202666,
+        "pooled_maximum_missing_pair_exposure": 0.2475997897913336,
+        "group_missing_pair_fraction": [
+          0.05128205128205128,
+          0.1282051282051282,
+          0.21794871794871795,
+          0.20512820512820512
+        ],
+        "group_missing_pair_counts": [
+          8,
+          20,
+          34,
+          32
+        ],
+        "support_size": 4,
+        "probability": [
+          0.0,
+          0.0211574701690826,
+          0.4097577010670194,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.33643484930327267,
+          0.0,
+          0.23264997946062546
+        ]
+      }
+    },
+    {
+      "rho": 1.0,
+      "gamma": 0.5,
+      "probability": [
+        0.0,
+        0.0211574701690826,
+        0.4097577010670194,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.33643484930327267,
+        0.0,
+        0.23264997946062546
+      ],
+      "training_robust_value": -0.26261329122267235,
+      "solver_seconds": 0.0024539169971831143,
+      "primal_residual": 5.551115123125783e-17,
+      "development": {
+        "group_win_rates": [
+          0.3822387852227844,
+          0.4020948108253761,
+          0.4051525285393503,
+          0.4346790432720501
+        ],
+        "group_worst_opponent": [
+          11,
+          10,
+          2,
+          10
+        ],
+        "pooled_win_rate": 0.4967227373793761,
+        "pooled_worst_opponent": 2,
+        "worst_eligible_group_win_rate": 0.3822387852227844,
+        "worst_all_group_win_rate": 0.3822387852227844,
+        "eligible_groups": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "group_missing_pair_exposure_at_worst_opponent": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "group_maximum_missing_pair_exposure": [
+          0.0,
+          0.33643484930327267,
+          0.430915171236102,
+          0.430915171236102
+        ],
+        "pooled_missing_pair_exposure_at_worst_opponent": 0.003221272485202666,
+        "pooled_maximum_missing_pair_exposure": 0.2475997897913336,
+        "group_missing_pair_fraction": [
+          0.05128205128205128,
+          0.1282051282051282,
+          0.21794871794871795,
+          0.20512820512820512
+        ],
+        "group_missing_pair_counts": [
+          8,
+          20,
+          34,
+          32
+        ],
+        "support_size": 4,
+        "probability": [
+          0.0,
+          0.0211574701690826,
+          0.4097577010670194,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.33643484930327267,
+          0.0,
+          0.23264997946062546
+        ]
+      }
+    },
+    {
+      "rho": 0.0,
+      "gamma": 1,
+      "probability": [
+        0.0,
+        0.0,
+        0.7115549609089229,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.2884450390910771
+      ],
+      "training_robust_value": -0.22776603260253264,
+      "solver_seconds": 0.0021536249987548217,
+      "primal_residual": 7.657528295644483e-17,
+      "development": {
+        "group_win_rates": [
+          0.4278887402272307,
+          0.3525630026060718,
+          0.4285714285714286,
+          0.39794449174588115
+        ],
+        "group_worst_opponent": [
+          11,
+          10,
+          11,
+          10
+        ],
+        "pooled_win_rate": 0.48456160783012925,
+        "pooled_worst_opponent": 12,
+        "worst_eligible_group_win_rate": 0.3525630026060718,
+        "worst_all_group_win_rate": 0.3525630026060718,
+        "eligible_groups": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "group_missing_pair_exposure_at_worst_opponent": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "group_maximum_missing_pair_exposure": [
+          0.0,
+          0.0,
+          0.7115549609089229,
+          0.7115549609089229
+        ],
+        "pooled_missing_pair_exposure_at_worst_opponent": 0.0,
+        "pooled_maximum_missing_pair_exposure": 0.237184986969641,
+        "group_missing_pair_fraction": [
+          0.05128205128205128,
+          0.1282051282051282,
+          0.21794871794871795,
+          0.20512820512820512
+        ],
+        "group_missing_pair_counts": [
+          8,
+          20,
+          34,
+          32
+        ],
+        "support_size": 2,
+        "probability": [
+          0.0,
+          0.0,
+          0.7115549609089229,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.2884450390910771
+        ]
+      }
+    },
+    {
+      "rho": 0.1,
+      "gamma": 1,
+      "probability": [
+        0.0,
+        0.004060242550936317,
+        0.6145324945242463,
+        0.04509968738045129,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.33630757554436613
+      ],
+      "training_robust_value": -0.2915805320168231,
+      "solver_seconds": 0.003316834001452662,
+      "primal_residual": 1.6653345369377348e-16,
+      "development": {
+        "group_win_rates": [
+          0.4077297844586772,
+          0.36272908725957476,
+          0.4320828521379563,
+          0.41473663767676566
+        ],
+        "group_worst_opponent": [
+          11,
+          10,
+          11,
+          10
+        ],
+        "pooled_win_rate": 0.48902585591151865,
+        "pooled_worst_opponent": 12,
+        "worst_eligible_group_win_rate": 0.36272908725957476,
+        "worst_all_group_win_rate": 0.36272908725957476,
+        "eligible_groups": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "group_missing_pair_exposure_at_worst_opponent": [
+          0.0,
+          0.04509968738045129,
+          0.049159929931387604,
+          0.0
+        ],
+        "group_maximum_missing_pair_exposure": [
+          0.04509968738045129,
+          0.049159929931387604,
+          0.6185927370751826,
+          0.6596321819046976
+        ],
+        "pooled_missing_pair_exposure_at_worst_opponent": 0.0,
+        "pooled_maximum_missing_pair_exposure": 0.20619757902506086,
+        "group_missing_pair_fraction": [
+          0.05128205128205128,
+          0.1282051282051282,
+          0.21794871794871795,
+          0.20512820512820512
+        ],
+        "group_missing_pair_counts": [
+          8,
+          20,
+          34,
+          32
+        ],
+        "support_size": 4,
+        "probability": [
+          0.0,
+          0.004060242550936317,
+          0.6145324945242463,
+          0.04509968738045129,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.33630757554436613
+        ]
+      }
+    },
+    {
+      "rho": 0.2,
+      "gamma": 1,
+      "probability": [
+        0.0,
+        0.15590120298131552,
+        0.31790325449491497,
+        0.05643544098025692,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.16283842793139292,
+        0.0,
+        0.3069216736121197
+      ],
+      "training_robust_value": -0.3297796810505149,
+      "solver_seconds": 0.002866999995603692,
+      "primal_residual": 3.2959746043559335e-16,
+      "development": {
+        "group_win_rates": [
+          0.3607404029481425,
+          0.36955359599524085,
+          0.4217066497427479,
+          0.42973348102377196
+        ],
+        "group_worst_opponent": [
+          11,
+          10,
+          2,
+          10
+        ],
+        "pooled_win_rate": 0.4737985861520751,
+        "pooled_worst_opponent": 10,
+        "worst_eligible_group_win_rate": 0.3607404029481425,
+        "worst_all_group_win_rate": 0.3607404029481425,
+        "eligible_groups": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "group_missing_pair_exposure_at_worst_opponent": [
+          0.0,
+          0.05643544098025692,
+          0.05643544098025692,
+          0.0
+        ],
+        "group_maximum_missing_pair_exposure": [
+          0.05643544098025692,
+          0.21233664396157242,
+          0.5192583175736921,
+          0.47380445747623046
+        ],
+        "pooled_missing_pair_exposure_at_worst_opponent": 0.01743905969029561,
+        "pooled_maximum_missing_pair_exposure": 0.20825336040240816,
+        "group_missing_pair_fraction": [
+          0.05128205128205128,
+          0.1282051282051282,
+          0.21794871794871795,
+          0.20512820512820512
+        ],
+        "group_missing_pair_counts": [
+          8,
+          20,
+          34,
+          32
+        ],
+        "support_size": 5,
+        "probability": [
+          0.0,
+          0.15590120298131552,
+          0.31790325449491497,
+          0.05643544098025692,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.16283842793139292,
+          0.0,
+          0.3069216736121197
+        ]
+      }
+    },
+    {
+      "rho": 0.3,
+      "gamma": 1,
+      "probability": [
+        0.0,
+        0.23474789506034083,
+        0.3127835465976616,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.15386075201985044,
+        0.0,
+        0.2986078063221471
+      ],
+      "training_robust_value": -0.36206465076802175,
+      "solver_seconds": 0.002829083001415711,
+      "primal_residual": 1.249000902703301e-16,
+      "development": {
+        "group_win_rates": [
+          0.36057994057276466,
+          0.3475842597500728,
+          0.42458857360966706,
+          0.4082043253930167
+        ],
+        "group_worst_opponent": [
+          11,
+          10,
+          2,
+          10
+        ],
+        "pooled_win_rate": 0.4699401196285211,
+        "pooled_worst_opponent": 10,
+        "worst_eligible_group_win_rate": 0.3475842597500728,
+        "worst_all_group_win_rate": 0.3475842597500728,
+        "eligible_groups": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "group_missing_pair_exposure_at_worst_opponent": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "group_maximum_missing_pair_exposure": [
+          0.0,
+          0.23474789506034083,
+          0.5475314416580024,
+          0.5475314416580024
+        ],
+        "pooled_missing_pair_exposure_at_worst_opponent": 0.0,
+        "pooled_maximum_missing_pair_exposure": 0.23005483905970234,
+        "group_missing_pair_fraction": [
+          0.05128205128205128,
+          0.1282051282051282,
+          0.21794871794871795,
+          0.20512820512820512
+        ],
+        "group_missing_pair_counts": [
+          8,
+          20,
+          34,
+          32
+        ],
+        "support_size": 4,
+        "probability": [
+          0.0,
+          0.23474789506034083,
+          0.3127835465976616,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.15386075201985044,
+          0.0,
+          0.2986078063221471
+        ]
+      }
+    },
+    {
+      "rho": 0.4,
+      "gamma": 1,
+      "probability": [
+        0.0,
+        0.22565741255113989,
+        0.2978099134117179,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.17637214607744078,
+        0.0,
+        0.3001605279597014
+      ],
+      "training_robust_value": -0.3811380411727706,
+      "solver_seconds": 0.002878874998714309,
+      "primal_residual": 4.718447854656915e-16,
+      "development": {
+        "group_win_rates": [
+          0.3579549415719779,
+          0.35265173787006826,
+          0.4205778876604763,
+          0.41152053170320735
+        ],
+        "group_worst_opponent": [
+          11,
+          10,
+          2,
+          10
+        ],
+        "pooled_win_rate": 0.47068166842801207,
+        "pooled_worst_opponent": 10,
+        "worst_eligible_group_win_rate": 0.35265173787006826,
+        "worst_all_group_win_rate": 0.35265173787006826,
+        "eligible_groups": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "group_missing_pair_exposure_at_worst_opponent": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "group_maximum_missing_pair_exposure": [
+          0.0,
+          0.22565741255113989,
+          0.5258179405108413,
+          0.5234673259628578
+        ],
+        "pooled_missing_pair_exposure_at_worst_opponent": 0.0,
+        "pooled_maximum_missing_pair_exposure": 0.2289896907304681,
+        "group_missing_pair_fraction": [
+          0.05128205128205128,
+          0.1282051282051282,
+          0.21794871794871795,
+          0.20512820512820512
+        ],
+        "group_missing_pair_counts": [
+          8,
+          20,
+          34,
+          32
+        ],
+        "support_size": 4,
+        "probability": [
+          0.0,
+          0.22565741255113989,
+          0.2978099134117179,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.17637214607744078,
+          0.0,
+          0.3001605279597014
+        ]
+      }
+    },
+    {
+      "rho": 0.5,
+      "gamma": 1,
+      "probability": [
+        0.0,
+        0.2092234895743031,
+        0.29560411580855583,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.18955143680011086,
+        0.0,
+        0.30562095781703025
+      ],
+      "training_robust_value": -0.3922834602764421,
+      "solver_seconds": 0.0027295830004732125,
+      "primal_residual": 3.469446951953614e-16,
+      "development": {
+        "group_win_rates": [
+          0.3571322728166735,
+          0.3574035047112467,
+          0.4174712675638098,
+          0.41428704220925744
+        ],
+        "group_worst_opponent": [
+          11,
+          10,
+          2,
+          10
+        ],
+        "pooled_win_rate": 0.47242672232134564,
+        "pooled_worst_opponent": 10,
+        "worst_eligible_group_win_rate": 0.3571322728166735,
+        "worst_all_group_win_rate": 0.3571322728166735,
+        "eligible_groups": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "group_missing_pair_exposure_at_worst_opponent": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "group_maximum_missing_pair_exposure": [
+          0.0,
+          0.2092234895743031,
+          0.5148444473913334,
+          0.5048276053828589
+        ],
+        "pooled_missing_pair_exposure_at_worst_opponent": 0.0,
+        "pooled_maximum_missing_pair_exposure": 0.226848970102789,
+        "group_missing_pair_fraction": [
+          0.05128205128205128,
+          0.1282051282051282,
+          0.21794871794871795,
+          0.20512820512820512
+        ],
+        "group_missing_pair_counts": [
+          8,
+          20,
+          34,
+          32
+        ],
+        "support_size": 4,
+        "probability": [
+          0.0,
+          0.2092234895743031,
+          0.29560411580855583,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.18955143680011086,
+          0.0,
+          0.30562095781703025
+        ]
+      }
+    },
+    {
+      "rho": 0.6,
+      "gamma": 1,
+      "probability": [
+        0.0,
+        0.20131995096217747,
+        0.29252792678656603,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.198120162707781,
+        0.0,
+        0.3080319595434755
+      ],
+      "training_robust_value": -0.4008018670942857,
+      "solver_seconds": 0.0026397089968668297,
+      "primal_residual": 4.926614671774132e-16,
+      "development": {
+        "group_win_rates": [
+          0.35641865783580473,
+          0.3600461642925715,
+          0.4156413129581239,
+          0.4158792312847947
+        ],
+        "group_worst_opponent": [
+          11,
+          10,
+          2,
+          10
+        ],
+        "pooled_win_rate": 0.47323318341523035,
+        "pooled_worst_opponent": 10,
+        "worst_eligible_group_win_rate": 0.35641865783580473,
+        "worst_all_group_win_rate": 0.35641865783580473,
+        "eligible_groups": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "group_missing_pair_exposure_at_worst_opponent": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "group_maximum_missing_pair_exposure": [
+          0.0,
+          0.20131995096217747,
+          0.509351910505653,
+          0.4938478777487435
+        ],
+        "pooled_missing_pair_exposure_at_worst_opponent": 0.0,
+        "pooled_maximum_missing_pair_exposure": 0.2258368743926162,
+        "group_missing_pair_fraction": [
+          0.05128205128205128,
+          0.1282051282051282,
+          0.21794871794871795,
+          0.20512820512820512
+        ],
+        "group_missing_pair_counts": [
+          8,
+          20,
+          34,
+          32
+        ],
+        "support_size": 4,
+        "probability": [
+          0.0,
+          0.20131995096217747,
+          0.29252792678656603,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.198120162707781,
+          0.0,
+          0.3080319595434755
+        ]
+      }
+    },
+    {
+      "rho": 0.7,
+      "gamma": 1,
+      "probability": [
+        0.0,
+        0.19561520689040332,
+        0.28611341526046435,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.208946752445692,
+        0.0,
+        0.30932462540344036
+      ],
+      "training_robust_value": -0.40761640798483934,
+      "solver_seconds": 0.0027471669964143075,
+      "primal_residual": 4.163336342344337e-17,
+      "development": {
+        "group_win_rates": [
+          0.3552418504264574,
+          0.3626974061824576,
+          0.41362143702514464,
+          0.41757307836509716
+        ],
+        "group_worst_opponent": [
+          11,
+          10,
+          2,
+          10
+        ],
+        "pooled_win_rate": 0.4737470562419152,
+        "pooled_worst_opponent": 10,
+        "worst_eligible_group_win_rate": 0.3552418504264574,
+        "worst_all_group_win_rate": 0.3552418504264574,
+        "eligible_groups": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "group_missing_pair_exposure_at_worst_opponent": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "group_maximum_missing_pair_exposure": [
+          0.0,
+          0.208946752445692,
+          0.5049398322938436,
+          0.48172862215086765
+        ],
+        "pooled_missing_pair_exposure_at_worst_opponent": 0.0,
+        "pooled_maximum_missing_pair_exposure": 0.22514263629251657,
+        "group_missing_pair_fraction": [
+          0.05128205128205128,
+          0.1282051282051282,
+          0.21794871794871795,
+          0.20512820512820512
+        ],
+        "group_missing_pair_counts": [
+          8,
+          20,
+          34,
+          32
+        ],
+        "support_size": 4,
+        "probability": [
+          0.0,
+          0.19561520689040332,
+          0.28611341526046435,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.208946752445692,
+          0.0,
+          0.30932462540344036
+        ]
+      }
+    },
+    {
+      "rho": 0.8,
+      "gamma": 1,
+      "probability": [
+        0.0,
+        0.19165292708773307,
+        0.27493239283026955,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.22390997770005658,
+        0.0,
+        0.30950470238194083
+      ],
+      "training_robust_value": -0.4117553203432978,
+      "solver_seconds": 0.002579291998699773,
+      "primal_residual": 5.551115123125783e-17,
+      "development": {
+        "group_win_rates": [
+          0.35336334027321653,
+          0.36573158616377444,
+          0.41109755331966713,
+          0.4196229008187786
+        ],
+        "group_worst_opponent": [
+          11,
+          10,
+          2,
+          10
+        ],
+        "pooled_win_rate": 0.47399456014365526,
+        "pooled_worst_opponent": 10,
+        "worst_eligible_group_win_rate": 0.35336334027321653,
+        "worst_all_group_win_rate": 0.35336334027321653,
+        "eligible_groups": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "group_missing_pair_exposure_at_worst_opponent": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "group_maximum_missing_pair_exposure": [
+          0.0,
+          0.22390997770005658,
+          0.5011576294696739,
+          0.4665853199180026
+        ],
+        "pooled_missing_pair_exposure_at_worst_opponent": 0.0,
+        "pooled_maximum_missing_pair_exposure": 0.22471864028899136,
+        "group_missing_pair_fraction": [
+          0.05128205128205128,
+          0.1282051282051282,
+          0.21794871794871795,
+          0.20512820512820512
+        ],
+        "group_missing_pair_counts": [
+          8,
+          20,
+          34,
+          32
+        ],
+        "support_size": 4,
+        "probability": [
+          0.0,
+          0.19165292708773307,
+          0.27493239283026955,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.22390997770005658,
+          0.0,
+          0.30950470238194083
+        ]
+      }
+    },
+    {
+      "rho": 0.9,
+      "gamma": 1,
+      "probability": [
+        0.0,
+        0.19101662964838312,
+        0.2731368467568064,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.22631290288150177,
+        0.0,
+        0.30953362071330864
+      ],
+      "training_robust_value": -0.4124199829785832,
+      "solver_seconds": 0.0024479999992763624,
+      "primal_residual": 5.551115123125783e-17,
+      "development": {
+        "group_win_rates": [
+          0.3530616727333587,
+          0.3662188412413532,
+          0.41069224606753163,
+          0.4199520791815789
+        ],
+        "group_worst_opponent": [
+          11,
+          10,
+          2,
+          10
+        ],
+        "pooled_win_rate": 0.4740343064782781,
+        "pooled_worst_opponent": 10,
+        "worst_eligible_group_win_rate": 0.3530616727333587,
+        "worst_all_group_win_rate": 0.3530616727333587,
+        "eligible_groups": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "group_missing_pair_exposure_at_worst_opponent": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "group_maximum_missing_pair_exposure": [
+          0.0,
+          0.22631290288150177,
+          0.5005502503616918,
+          0.4641534764051895
+        ],
+        "pooled_missing_pair_exposure_at_worst_opponent": 0.0,
+        "pooled_maximum_missing_pair_exposure": 0.22465055131376147,
+        "group_missing_pair_fraction": [
+          0.05128205128205128,
+          0.1282051282051282,
+          0.21794871794871795,
+          0.20512820512820512
+        ],
+        "group_missing_pair_counts": [
+          8,
+          20,
+          34,
+          32
+        ],
+        "support_size": 4,
+        "probability": [
+          0.0,
+          0.19101662964838312,
+          0.2731368467568064,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.22631290288150177,
+          0.0,
+          0.30953362071330864
+        ]
+      }
+    },
+    {
+      "rho": 1.0,
+      "gamma": 1,
+      "probability": [
+        0.0,
+        0.19101662964838312,
+        0.2731368467568064,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.22631290288150177,
+        0.0,
+        0.30953362071330864
+      ],
+      "training_robust_value": -0.4124199829785832,
+      "solver_seconds": 0.0029865830001654103,
+      "primal_residual": 5.551115123125783e-17,
+      "development": {
+        "group_win_rates": [
+          0.3530616727333587,
+          0.3662188412413532,
+          0.41069224606753163,
+          0.4199520791815789
+        ],
+        "group_worst_opponent": [
+          11,
+          10,
+          2,
+          10
+        ],
+        "pooled_win_rate": 0.4740343064782781,
+        "pooled_worst_opponent": 10,
+        "worst_eligible_group_win_rate": 0.3530616727333587,
+        "worst_all_group_win_rate": 0.3530616727333587,
+        "eligible_groups": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "group_missing_pair_exposure_at_worst_opponent": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "group_maximum_missing_pair_exposure": [
+          0.0,
+          0.22631290288150177,
+          0.5005502503616918,
+          0.4641534764051895
+        ],
+        "pooled_missing_pair_exposure_at_worst_opponent": 0.0,
+        "pooled_maximum_missing_pair_exposure": 0.22465055131376147,
+        "group_missing_pair_fraction": [
+          0.05128205128205128,
+          0.1282051282051282,
+          0.21794871794871795,
+          0.20512820512820512
+        ],
+        "group_missing_pair_counts": [
+          8,
+          20,
+          34,
+          32
+        ],
+        "support_size": 4,
+        "probability": [
+          0.0,
+          0.19101662964838312,
+          0.2731368467568064,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.22631290288150177,
+          0.0,
+          0.30953362071330864
+        ]
+      }
+    }
+  ],
+  "ordinary": {
+    "rho": 0.0,
+    "gamma": 0,
+    "probability": [
+      0.0,
+      0.0,
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "training_robust_value": 0.0,
+    "solver_seconds": 0.003144832997350022,
+    "primal_residual": 4.1345217011955936e-17,
+    "development": {
+      "group_win_rates": [
+        0.4166666666666667,
+        0.33333333333333337,
+        0.4285714285714286,
+        0.375
+      ],
+      "group_worst_opponent": [
+        12,
+        10,
+        11,
+        10
+      ],
+      "pooled_win_rate": 0.4783033033033033,
+      "pooled_worst_opponent": 12,
+      "worst_eligible_group_win_rate": 0.33333333333333337,
+      "worst_all_group_win_rate": 0.33333333333333337,
+      "eligible_groups": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "group_missing_pair_exposure_at_worst_opponent": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "group_maximum_missing_pair_exposure": [
+        0.0,
+        0.0,
+        1.0,
+        1.0
+      ],
+      "pooled_missing_pair_exposure_at_worst_opponent": 0.0,
+      "pooled_maximum_missing_pair_exposure": 0.33333333333333337,
+      "group_missing_pair_fraction": [
+        0.05128205128205128,
+        0.1282051282051282,
+        0.21794871794871795,
+        0.20512820512820512
+      ],
+      "group_missing_pair_counts": [
+        8,
+        20,
+        34,
+        32
+      ],
+      "support_size": 1,
+      "probability": [
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    }
+  },
+  "paper": {
+    "rho": 0.9,
+    "gamma": 0,
+    "probability": [
+      0.0,
+      0.0,
+      0.6563713896034391,
+      0.03271584690019508,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.3109127634963658,
+      0.0,
+      0.0
+    ],
+    "training_robust_value": -0.1727293130535366,
+    "solver_seconds": 0.0023540420006611384,
+    "primal_residual": 0,
+    "development": {
+      "group_win_rates": [
+        0.4362084146194085,
+        0.3906047683994268,
+        0.448181206083939,
+        0.4234062174496026
+      ],
+      "group_worst_opponent": [
+        12,
+        10,
+        2,
+        10
+      ],
+      "pooled_win_rate": 0.4903777344407578,
+      "pooled_worst_opponent": 2,
+      "worst_eligible_group_win_rate": 0.3906047683994268,
+      "worst_all_group_win_rate": 0.3906047683994268,
+      "eligible_groups": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "group_missing_pair_exposure_at_worst_opponent": [
+        0.0,
+        0.03271584690019508,
+        0.03271584690019508,
+        0.0
+      ],
+      "group_maximum_missing_pair_exposure": [
+        0.03271584690019508,
+        0.3109127634963658,
+        0.6563713896034391,
+        0.6890872365036342
+      ],
+      "pooled_missing_pair_exposure_at_worst_opponent": 0.010905282300065025,
+      "pooled_maximum_missing_pair_exposure": 0.31486530813741076,
+      "group_missing_pair_fraction": [
+        0.05128205128205128,
+        0.1282051282051282,
+        0.21794871794871795,
+        0.20512820512820512
+      ],
+      "group_missing_pair_counts": [
+        8,
+        20,
+        34,
+        32
+      ],
+      "support_size": 3,
+      "probability": [
+        0.0,
+        0.0,
+        0.6563713896034391,
+        0.03271584690019508,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.3109127634963658,
+        0.0,
+        0.0
+      ]
+    }
+  },
+  "extension": {
+    "rho": 0.9,
+    "gamma": 0.25,
+    "probability": [
+      0.0,
+      0.001436940522663245,
+      0.6225362251893631,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.3346078850901182,
+      0.0,
+      0.04141894919785538
+    ],
+    "training_robust_value": -0.21562162732118578,
+    "solver_seconds": 0.002648499998031184,
+    "primal_residual": 2.7755575615628914e-17,
+    "development": {
+      "group_win_rates": [
+        0.42946733880646587,
+        0.39167098539185496,
+        0.4373288609520044,
+        0.42006080225522563
+      ],
+      "group_worst_opponent": [
+        12,
+        10,
+        2,
+        10
+      ],
+      "pooled_win_rate": 0.4943297938535301,
+      "pooled_worst_opponent": 2,
+      "worst_eligible_group_win_rate": 0.39167098539185496,
+      "worst_all_group_win_rate": 0.39167098539185496,
+      "eligible_groups": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "group_missing_pair_exposure_at_worst_opponent": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "group_maximum_missing_pair_exposure": [
+        0.0,
+        0.3346078850901182,
+        0.6239731657120264,
+        0.6239731657120264
+      ],
+      "pooled_missing_pair_exposure_at_worst_opponent": 0.00021877743092800757,
+      "pooled_maximum_missing_pair_exposure": 0.31138790621563994,
+      "group_missing_pair_fraction": [
+        0.05128205128205128,
+        0.1282051282051282,
+        0.21794871794871795,
+        0.20512820512820512
+      ],
+      "group_missing_pair_counts": [
+        8,
+        20,
+        34,
+        32
+      ],
+      "support_size": 4,
+      "probability": [
+        0.0,
+        0.001436940522663245,
+        0.6225362251893631,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.3346078850901182,
+        0.0,
+        0.04141894919785538
+      ]
+    }
+  },
+  "joint_envelope_secondary_only": {
+    "rho": 0.4,
+    "gamma": 0.5,
+    "probability": [
+      0.0,
+      0.0,
+      0.4793752778454041,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.3257905991025329,
+      0.0,
+      0.19483412305206307
+    ],
+    "training_robust_value": -0.19733184266525564,
+    "solver_seconds": 0.00269754199689487,
+    "primal_residual": 1.1102230246251565e-16,
+    "development": {
+      "group_win_rates": [
+        0.3969930360532288,
+        0.400620708053893,
+        0.413229212974234,
+        0.43122199376695797
+      ],
+      "group_worst_opponent": [
+        11,
+        10,
+        2,
+        10
+      ],
+      "pooled_win_rate": 0.49795358655347194,
+      "pooled_worst_opponent": 2,
+      "worst_eligible_group_win_rate": 0.3969930360532288,
+      "worst_all_group_win_rate": 0.3969930360532288,
+      "eligible_groups": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "group_missing_pair_exposure_at_worst_opponent": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "group_maximum_missing_pair_exposure": [
+        0.0,
+        0.3257905991025329,
+        0.4793752778454041,
+        0.4793752778454041
+      ],
+      "pooled_missing_pair_exposure_at_worst_opponent": 0.0,
+      "pooled_maximum_missing_pair_exposure": 0.2604639894549264,
+      "group_missing_pair_fraction": [
+        0.05128205128205128,
+        0.1282051282051282,
+        0.21794871794871795,
+        0.20512820512820512
+      ],
+      "group_missing_pair_counts": [
+        8,
+        20,
+        34,
+        32
+      ],
+      "support_size": 3,
+      "probability": [
+        0.0,
+        0.0,
+        0.4793752778454041,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.3257905991025329,
+        0.0,
+        0.19483412305206307
+      ]
+    }
+  },
+  "reference_rankings": {
+    "bt": {
+      "ranking": [
+        2,
+        12,
+        10,
+        11,
+        9,
+        1,
+        8,
+        3,
+        0,
+        6,
+        5,
+        4,
+        7
+      ],
+      "scores": [
+        -0.304540794772855,
+        0.23846859321134045,
+        0.7157963609519344,
+        -0.2981010957492247,
+        -0.5791067542277468,
+        -0.5027989162347186,
+        -0.44999022020007606,
+        -0.8141348380801179,
+        0.22596523473641578,
+        0.2738115558285959,
+        0.5291866918837739,
+        0.32497292163845576,
+        0.6404712610142218
+      ],
+      "probability": [
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "development": {
+        "group_win_rates": [
+          0.4166666666666667,
+          0.33333333333333337,
+          0.4285714285714286,
+          0.375
+        ],
+        "group_worst_opponent": [
+          12,
+          10,
+          11,
+          10
+        ],
+        "pooled_win_rate": 0.4783033033033033,
+        "pooled_worst_opponent": 12,
+        "worst_eligible_group_win_rate": 0.33333333333333337,
+        "worst_all_group_win_rate": 0.33333333333333337,
+        "eligible_groups": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "group_missing_pair_exposure_at_worst_opponent": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "group_maximum_missing_pair_exposure": [
+          0.0,
+          0.0,
+          1.0,
+          1.0
+        ],
+        "pooled_missing_pair_exposure_at_worst_opponent": 0.0,
+        "pooled_maximum_missing_pair_exposure": 0.33333333333333337,
+        "group_missing_pair_fraction": [
+          0.05128205128205128,
+          0.1282051282051282,
+          0.21794871794871795,
+          0.20512820512820512
+        ],
+        "group_missing_pair_counts": [
+          8,
+          20,
+          34,
+          32
+        ],
+        "support_size": 1,
+        "probability": [
+          0.0,
+          0.0,
+          1.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      }
+    },
+    "elo": {
+      "ranking": [
+        10,
+        12,
+        9,
+        1,
+        2,
+        8,
+        11,
+        0,
+        3,
+        6,
+        5,
+        4,
+        7
+      ],
+      "scores": [
+        1000.9775592936656,
+        1084.1633634970592,
+        1060.7860872529964,
+        917.6455078302342,
+        860.1535088608462,
+        860.399642375547,
+        891.4594522106217,
+        741.888533159532,
+        1059.3192989586953,
+        1128.8505487496138,
+        1189.9056787241723,
+        1058.5302047401765,
+        1145.9206143468434
+      ],
+      "probability": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0
+      ],
+      "development": {
+        "group_win_rates": [
+          0.33333333333333337,
+          0.5,
+          0.33333333333333337,
+          0.33333333333333337
+        ],
+        "group_worst_opponent": [
+          0,
+          3,
+          2,
+          3
+        ],
+        "pooled_win_rate": 0.48074324324324325,
+        "pooled_worst_opponent": 2,
+        "worst_eligible_group_win_rate": 0.33333333333333337,
+        "worst_all_group_win_rate": 0.33333333333333337,
+        "eligible_groups": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "group_missing_pair_exposure_at_worst_opponent": [
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        "group_maximum_missing_pair_exposure": [
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        "pooled_missing_pair_exposure_at_worst_opponent": 0.0,
+        "pooled_maximum_missing_pair_exposure": 0.309009009009009,
+        "group_missing_pair_fraction": [
+          0.05128205128205128,
+          0.1282051282051282,
+          0.21794871794871795,
+          0.20512820512820512
+        ],
+        "group_missing_pair_counts": [
+          8,
+          20,
+          34,
+          32
+        ],
+        "support_size": 1,
+        "probability": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ]
+      }
+    }
+  },
+  "minimum_development_pooled_score": 0.45830330330330327,
+  "paper_development_gate_passed": true,
+  "extension_development_gate_passed": true,
+  "envelope_development_gate_passed": true,
+  "training_group_weights": [
+    0.3404784094439267,
+    0.315004659832246,
+    0.18328673501087295,
+    0.16123019571295433
+  ],
+  "test_outcomes_used_for_selection": false
+}

@@ -164,5 +164,37 @@
       "Incomplete SVG/contrast items remain manual judgment, not certified passes.",
       "No new spoken VoiceOver, full rich-text matrix or PageSpeed run."
     ]
+  },
+  "primary_action_header_followup": {
+    "date": "2026-11-28",
+    "scope": "Native phone390px,200percent text; primary editor Source/Save/Download/Cancel bounds and Cancel reachability",
+    "actions": [
+      {
+        "left": 20,
+        "name": "Source",
+        "right": 126.484375
+      },
+      {
+        "left": 132.484375,
+        "name": "Save",
+        "right": 211.484375
+      },
+      {
+        "left": 217.484375,
+        "name": "Download",
+        "right": 353.2578125
+      },
+      {
+        "left": 20,
+        "name": "Cancel",
+        "right": 124.53125
+      }
+    ],
+    "viewport_width": 390,
+    "font_scale": 2,
+    "public_document_width": 390,
+    "cancel_clicked_natively": true,
+    "whole_document_axe_rerun": false,
+    "evidence_limit": "Layout-only repair; earlier whole-document accessibility scans retain their own recorded states. Spoken screen-reader session and print not performed."
   }
 }

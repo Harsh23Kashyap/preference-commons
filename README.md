@@ -20,6 +20,9 @@ The extension replaces each off-diagonal margin with a pessimistic lower payoff 
 
 Python 3.11 and Node are sufficient; no GPU, API credentials or paid service is needed.
 
+
+For the commands below, first use the isolated research checkout described in the [reproduction guide](presentation/REPRODUCING.md). This branch also contains maintained website and publishing changes.
+
 ```sh
 python3.11 -m venv .venv
 .venv/bin/pip install -r requirements.txt
